@@ -395,8 +395,8 @@
   "pub": "2026-11-12"
  },
  "/glutathione-cream-with-centella/": {
-  "h": "c6c615cd5cdb9633",
-  "mod": "2026-11-28",
+  "h": "952afef2f830db98",
+  "mod": "2026-11-29",
   "pub": "2026-11-28"
  },
  "/glutathione-cream-with-coconut-oil/": {
@@ -418,6 +418,11 @@
   "h": "b7cdd2d73cb32fb5",
   "mod": "2026-11-05",
   "pub": "2026-11-03"
+ },
+ "/glutathione-cream-with-fitkari/": {
+  "h": "396249261c3c3f33",
+  "mod": "2026-11-29",
+  "pub": "2026-11-29"
  },
  "/glutathione-cream-with-ghee/": {
   "h": "27a6208dcb7a88a2",
@@ -455,8 +460,8 @@
   "pub": "2026-10-31"
  },
  "/glutathione-cream-with-malai/": {
-  "h": "870d4858921e79aa",
-  "mod": "2026-11-28",
+  "h": "201c0662cfa4f460",
+  "mod": "2026-11-29",
   "pub": "2026-11-28"
  },
  "/glutathione-cream-with-mulethi/": {
@@ -533,6 +538,11 @@
   "h": "dafe69eb477fc88a",
   "mod": "2026-11-27",
   "pub": "2026-11-26"
+ },
+ "/glutathione-cream-with-snail-mucin/": {
+  "h": "2cd58ef9502a13fe",
+  "mod": "2026-11-29",
+  "pub": "2026-11-29"
  },
  "/glutathione-cream-with-sunscreen/": {
   "h": "27ed87e98ebb66fa",
@@ -670,8 +680,8 @@
   "pub": "2026-10-20"
  },
  "/glutathione-guides/": {
-  "h": "1e36d01a9f3d54b4",
-  "mod": "2026-11-28",
+  "h": "2c20e6c8e704f657",
+  "mod": "2026-11-29",
   "pub": "2026-10-11"
  },
  "/glutathione-in-pregnancy/": {
