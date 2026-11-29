@@ -181,6 +181,7 @@ NEW_GUIDES = [
          refs=['study', 'review', 'ijdvl', 'fda'],
          body='''<p><b>Short answer:</b> glutathione creams and face washes are generally safe for most adults when used as directed. Glutathione <b>injections</b> for skin lightening are not considered safe and should be avoided.</p>
 <h2>Glutathione creams</h2><p>In the 10-week study of a 2%% glutathione lotion (%(study)s), only one of 30 women had mild redness, which cleared within two days without stopping. A 2025 systematic review (%(review)s) found topical glutathione generally well tolerated, but noted that safety data are still limited. As with any skincare, irritation is possible, especially in products that also contain retinol or acids.</p>
+<p>Safety is one question; whether it helps is another. Read <a href="/does-glutathione-cream-really-work/">does glutathione cream really work?</a> for what the studies show.</p>
 <h2>Glutathione tablets</h2><p>Short studies of oral glutathione reported mostly mild effects, but they were small and short. Tablets are supplements, so talk to a doctor first, especially if you take other medicines, have a medical condition or are pregnant.</p>
 <h2>Glutathione injections</h2><p>The %(fda)s warned that injectable skin-lightening products may be unsafe or ineffective and may contain unknown ingredients. The Indian Journal of Dermatology review (%(ijdvl)s) noted that no clinical trial supports IV glutathione for skin lightening, listed reported concerns, and advised dermatologists against using it for this purpose. Fake or contaminated injections sold online or in salons add further risk.</p>
 <h2>Who should be careful</h2><ul><li>Pregnant or breastfeeding women (and avoid retinol products unless a doctor approves).</li><li>People with eczema, rosacea, or very sensitive or broken skin.</li><li>Anyone using prescription creams for acne or pigmentation.</li></ul>
@@ -1189,6 +1190,7 @@ NEW_GUIDES += [
 <tr><td>Where it is made</td><td>In the body's own cells, mostly the liver</td></tr>
 <tr><td>Main job</td><td>Protects cells from oxidative damage and recycles vitamins C and E</td></tr>
 <tr><td>Link to skin tone</td><td>Slows tyrosinase, the enzyme that makes melanin, and may shift production towards lighter pheomelanin (%(ijdvl)s)</td></tr></tbody></table></div>
+<p>For what to expect on your own skin, week by week, read <a href="/glutathione-cream-results/">glutathione cream results</a>. To weigh the evidence, see <a href="/does-glutathione-cream-really-work/">does glutathione cream really work?</a></p>
 <h2>The main clinical studies on skin</h2><div class="tbl"><table><thead><tr><th>Study</th><th>What was tested</th><th>Who and how long</th><th>Finding</th></tr></thead><tbody>
 <tr><td>%(study)s</td><td>2%% oxidised glutathione lotion, twice daily</td><td>30 healthy women, 10 weeks</td><td>Melanin index fell more on the treated side than placebo</td></tr>
 <tr><td>%(oral)s</td><td>500 mg capsules daily</td><td>60 healthy adults, 4 weeks</td><td>Melanin index fell at all six measured sites versus placebo</td></tr>

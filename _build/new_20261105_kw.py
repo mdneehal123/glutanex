@@ -27,6 +27,7 @@ KW_NOV05 = [
 </tbody></table></div>
 <p>%(cream)s contains all of these, plus vitamin C, salicylic acid and peptides, for %(pcream)s.</p>
 
+<p>Our own <a href="/product/glutanex-glutathione-night-cream/">glutathione night cream with retinol</a> follows this rule: night use only, starting 2 to 3 nights a week.</p>
 <h2>A 4-week start plan</h2>
 <div class="tbl"><table><thead><tr><th>Weeks</th><th>How often</th><th>Tip</th></tr></thead><tbody>
 <tr><td>1 to 2</td><td>2 to 3 nights a week</td><td>Pea-sized amount on dry skin; avoid eyes and lips</td></tr>
@@ -70,6 +71,7 @@ KW_NOV05 = [
 <tr><td>Redness or itchy rash</td><td>Allergy to an ingredient</td><td>Stop using it</td></tr>
 </tbody></table></div>
 
+<p>Our <a href="/product/glutanex-gluta-boost-face-wash/">Gluta Boost glutathione face wash</a> is a foaming gel for all skin types; patch test it like any new product.</p>
 <h2>When to stop and see a doctor</h2>
 <ul><li>Swelling, hives or an itchy rash that spreads.</li><li>Burning that lasts after rinsing.</li><li>Dark patches that appear or worsen after use.</li><li>Any reaction near the eyes.</li></ul>
 
@@ -104,6 +106,7 @@ KW_NOV05 = [
 <tr><td>Real effect on tan</td><td>Small; sunscreen and leave-on care do the main work</td><td>Small; same as glutathione</td></tr>
 </tbody></table></div>
 
+<p>If you choose glutathione, the <a href="/product/glutanex-gluta-boost-face-wash/">GlutaNex glutathione face wash</a> is a 100 ml foaming gel with copper peptide and niacinamide.</p>
 <h2>How to choose</h2>
 <ul><li><b>Oily or acne-prone:</b> a gel that foams, with niacinamide or salicylic acid (more in <a href="/glutathione-face-wash-for-oily-skin/">glutathione face wash for oily skin</a>).</li><li><b>Dry:</b> a creamy or low-foam wash with glycerin or panthenol.</li><li><b>Sensitive:</b> fragrance-light, no scrub beads, no high-strength acids.</li><li><b>Following a glutathione routine:</b> a glutathione wash keeps it simple, but it is not required.</li></ul>
 <p>%(wash)s is a gel with glutathione, copper peptide and niacinamide; it has no vitamin C, so you can pair it with a vitamin C serum in the morning and %(cream)s at night.</p>

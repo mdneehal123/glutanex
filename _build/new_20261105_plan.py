@@ -70,6 +70,7 @@ PLAN05 = [
 <tr><td>Under ₹3,000</td><td><a href="/product/glutanex-glow-trio-night-cream-face-wash-shower-gel/">Glow Trio</a></td><td>%(ptrio)s</td><td>Brides, grooms, partners, a complete gift</td></tr>
 </tbody></table></div>
 
+<p>A simple two-step gift: the <a href="/product/glutanex-glow-duo-night-cream-face-wash/">GlutaNex Glow Duo</a>, a glutathione night cream and face wash set with free shipping and Cash on Delivery.</p>
 <h2>How to choose</h2>
 <ul><li><b>Unknown skin type:</b> pick a rinse-off gift (face wash, body wash).</li><li><b>Sensitive skin:</b> fragrance-light, rinse-off products; skip leave-on actives.</li><li><b>Pregnant or breastfeeding:</b> skip anything with retinol, including the GlutaNex Night Cream.</li><li><b>Someone with a routine:</b> a night cream or a full set is welcome.</li></ul>
 

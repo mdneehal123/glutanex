@@ -52,8 +52,19 @@ OCT20_D = [
 <li>Patchy brown areas on both cheeks, forehead or upper lip that may be melasma.</li>
 <li>No change at all after 12 weeks of steady use with daily sunscreen.</li>
 <li>Marks getting darker, or redness and burning that do not settle.</li>
-<li>Any spot that is new, growing, bleeding or changing colour.</li></ul>''',
-         faq=[("Is glutathione cream a scam?",
+<li>Any spot that is new, growing, bleeding or changing colour.</li></ul>
+<h2>Does glutathione cream work better than tablets or injections?</h2><p>They are different things. A cream acts on the skin you apply it to, and the studies on it are small but point to a modest change in how tan and tone look. Tablets have mixed evidence, and Indian dermatologists have warned that many claims go beyond it. Injections for skin tone carry real safety risks and are not a cosmetic shortcut. Compare all three in <a href="/glutathione-cream-vs-tablets-vs-injections/">glutathione cream vs tablets vs injections</a>, and ask a doctor before any supplement.</p>
+<h2>Who is most likely to notice a difference</h2><div class="tbl"><table><thead><tr><th>Concern</th><th>What a glutathione cream may do</th></tr></thead><tbody>
+<tr><td>Recent tan on the face</td><td>Most likely to look lighter over 8 to 12 weeks with daily sunscreen</td></tr>
+<tr><td>Dullness</td><td>A fresher, more even look, often noticed first</td></tr>
+<tr><td>Flat acne marks</td><td>May look less noticeable slowly (<a href="/glutathione-for-acne-marks/">acne marks guide</a>)</td></tr>
+<tr><td>Melasma</td><td>Not enough on its own; see a dermatologist (<a href="/glutathione-for-melasma/">melasma guide</a>)</td></tr>
+<tr><td>Natural skin colour</td><td>No change, and none should be promised</td></tr></tbody></table></div>''',
+         faq=[("Does glutathione cream work for tan?",
+               "It may help recent tan look lighter over 8 to 12 weeks, but only with sunscreen every morning. Without sun protection, new tan keeps coming back."),
+              ("Does glutathione cream work better than tablets?",
+               "They work differently. A cream acts only where you apply it and its effects are modest; tablet evidence is mixed. Ask a doctor before taking any supplement."),
+              ("Is glutathione cream a scam?",
                "Not in itself. There is small, placebo-controlled evidence that topical glutathione can modestly lower skin melanin readings. The scam is in the claims: overnight results, whitening or a permanent shade change are not supported."),
               ("How long does glutathione cream take to show results?",
                "Smoother, hydrated skin can show in a week or two. A brighter, more even look usually takes 6 to 8 weeks, and tan or marks 8 to 12 weeks, with daily sunscreen."),

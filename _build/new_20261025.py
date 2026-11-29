@@ -147,6 +147,7 @@ OCT25 = [
 <h2>Face skin vs body skin</h2>
 <p>Skin on your face is thinner, has more oil glands and is exposed to the sun every day. It reacts faster to harsh products and shows irritation more clearly. Skin on your body is thicker and usually less reactive, but it dries out in the shower, especially in winter and with hard water.</p>
 
+<p>For the face, use a face wash such as the <a href="/product/glutanex-gluta-boost-face-wash/">Gluta Boost glutathione face wash</a>; keep the shower gel for your body.</p>
 <h2>Face wash vs shower gel at a glance</h2>
 <div class="tbl"><table><thead><tr><th></th><th>Face wash</th><th>Shower gel</th></tr></thead><tbody>
 <tr><td>Made for</td><td>Thin, sensitive facial skin</td><td>Larger, thicker areas of body skin</td></tr>
@@ -196,6 +197,7 @@ OCT25 = [
 <li><b>Body:</b> wash with a shower gel such as %(gel)s in lukewarm water. Moisturise within a few minutes.</li>
 <li><b>Sunscreen:</b> a broad-spectrum sunscreen on the face, neck and any skin that is out in the sun. This is the step that matters most for even-looking tone. See <a href="/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a>.</li></ol>
 
+<p>For the face part of this routine in one order, the <a href="/product/glutanex-glow-duo-night-cream-face-wash/">glutathione cream and face wash combo</a> pairs our Night Cream with the Gluta Boost Face Wash.</p>
 <h2>The night routine</h2>
 <ol><li><b>Cleanse your face</b> with the face wash. Pat dry fully.</li>
 <li><b>Night cream:</b> a pea-sized amount of %(cream)s on the face and neck, avoiding the lips and eyes. It contains retinol and salicylic acid, so start 2 to 3 nights a week and build up. See <a href="/how-to-use-glutathione-cream/">how to use glutathione cream</a>.</li>

@@ -26,28 +26,29 @@ PRODUCTS = [
          tag='Bestseller',
          imgs=['cream-square', 'jar-night', 'jar-hand', 'jar-bag'], og='cream-square',
          summary='A rich night cream that pairs glutathione with niacinamide, vitamin C, retinol, hyaluronic acid, ceramides and peptides, plus aloe, turmeric and neem. Made for skin that looks brighter, smoother and more even by morning.',
-         title='Glutathione Face Cream for Night, 30 g | GlutaNex Night Cream',
+         title='Glutathione Night Cream for Face, 30 g | GlutaNex',
          sub='Glutathione face cream · night formula with niacinamide and vitamin C',
          alt_names=['GlutaNex Glutathione Face Cream', 'Glutathione Cream for Face'],
-         desc='GlutaNex glutathione face cream for night with niacinamide, vitamin C, retinol and hyaluronic acid, for brighter, more even-looking skin. COD across India.'),
+         desc='GlutaNex glutathione face cream for night with niacinamide, vitamin C, retinol and hyaluronic acid, for brighter, more even-looking skin. COD across India.',
+         meta_desc='Glutathione night cream for face, 30 g, ₹2,499: glutathione with niacinamide, vitamin C, retinol and ceramides. Night use only. Free shipping, COD.'),
     dict(id='wash', slug='glutanex-gluta-boost-face-wash', short='Face Wash', sku='GNX-WASH-100',
          name='GlutaNex Gluta Boost Face Wash', size='100 ml pump bottle', price=399, mrp=599,  # confirmed 11 Oct 2026
          tag='New',
          imgs=['facewash-square', 'facewash', 'facewash-foam'], og='facewash-square',
          summary='A daily foaming gel face wash made with glutathione and copper peptide, plus niacinamide, aloe, chamomile and panthenol. It lifts away dirt, oil and the day\'s build-up and leaves skin feeling fresh and soft, and it is the first step before your glutathione night cream.',
-         title='GlutaNex Glutathione Face Wash 100 ml | Gluta Boost with Peptide',
+         title='Glutathione Face Wash 100 ml with Copper Peptide | GlutaNex',
          sub='Glutathione face wash · foaming gel with copper peptide and niacinamide',
          alt_names=['GlutaNex Glutathione Face Wash', 'Gluta Boost Glutathione Face Wash'],
          desc='GlutaNex Gluta Boost Face Wash, 100 ml: a foaming glutathione face wash with copper peptide, niacinamide, aloe and panthenol for daily cleansing. For all skin types. COD across India.',
-         meta_desc='GlutaNex Gluta Boost glutathione face wash, 100 ml, with copper peptide, niacinamide, aloe and panthenol, for oily, combination and normal skin. COD.'),
+         meta_desc='Glutathione face wash, 100 ml, ₹399: GlutaNex Gluta Boost foaming gel with copper peptide, niacinamide, aloe and panthenol for daily use. Free shipping, COD.'),
     dict(id='duo', slug='glutanex-glow-duo-night-cream-face-wash', short='Glow Duo', sku='GNX-DUO',
          name='GlutaNex Glow Duo: Night Cream + Face Wash', size='Night Cream 30 g + Face Wash 100 ml', price=2699, mrp=3599,  # duo: MRP = 3000 + 599; saves 199 vs buying both separately (2898)
          tag='Combo · Save ₹199',
          imgs=['duo-square', 'cream-square', 'facewash-square'], og='duo-square',
          summary='The full GlutaNex ritual: cleanse with Gluta Boost Face Wash, then finish with the Glutathione Night Cream.',
-         title='GlutaNex Glow Duo: Glutathione Night Cream + Face Wash Set',
+         title='Glutathione Cream and Face Wash Combo | GlutaNex Glow Duo',
          desc='GlutaNex Glow Duo: Glutathione Night Cream with Gluta Boost Face Wash at one price. A complete glutathione night routine. Cash on Delivery.',
-         meta_desc='GlutaNex Glow Duo: Glutathione Night Cream 30 g and Gluta Boost Face Wash 100 ml, a cleanse-then-treat set that costs less than both. Free shipping, COD.'),
+         meta_desc='Glutathione cream and face wash combo: GlutaNex Night Cream 30 g and Gluta Boost Face Wash 100 ml for ₹2,699, ₹199 less than both. Free shipping, COD.'),
     dict(id='gel', slug='glutanex-aqua-fresh-shower-gel', short='Shower Gel', sku='GNX-GEL-100', price=399, mrp=499,
          name='GlutaNex Aqua Fresh Shower Gel', size='100 ml pump bottle', tag='New',
          imgs=['gel-square', 'washgel-square'], og='gel-square',
@@ -634,10 +635,18 @@ SOON_FAQ = {
                              ('How often can I use it?', 'The pack says morning and night. If your skin feels tight, wash once at night and just rinse with water in the morning.'),
                              ('Is it suitable for all skin types?', 'It is made for all skin types, as printed on the pack. Patch test first on a small area for 24 hours. If redness, itching or burning continues, stop and speak to a dermatologist.'),
                              ('Does a face wash work like a glutathione cream?', 'No. A wash stays on your skin for under a minute and is rinsed off, so its main job is cleansing and keeping skin fresh. Read <a href="/glutathione-face-wash/">what a glutathione face wash can and cannot do</a>.'),
-                             ('What does the pack say it is free from?', 'The carton states paraben-free, sulfate-free and cruelty-free.')]),
-    'duo': _soon_faq(None, [('How much do I save with the Glow Duo?', 'The Duo costs less than buying the Night Cream and the Face Wash separately; the saving is shown on the product page.'),
+                             ('What does the pack say it is free from?', 'The carton states paraben-free, sulfate-free and cruelty-free.'),
+                             ('Can I use it with a glutathione night cream?', 'Yes. Wash, pat dry, then apply the night cream. The <a href="/product/glutanex-glow-duo-night-cream-face-wash/">Glow Duo</a> has both at one price.'),
+                             ('How long does a 100 ml bottle last?', 'It depends on how much you use and how often you wash. A small amount that lathers well is enough each time, and the pump makes it easy not to waste it.')]),
+    'duo': _soon_faq(None, [('How much do I save with the Glow Duo?', 'The Duo is ₹2,699, which is ₹199 less than buying the Night Cream (₹2,499) and the Face Wash (₹399) separately.'),
                             ('What is in the Glow Duo?', 'One Glutathione Night Cream (30 g) and one Gluta Boost Face Wash (100 ml): cleanse, then treat.'),
-                            ('Can I use the Night Cream during pregnancy?', 'The Night Cream contains retinol (vitamin A) and salicylic acid. Do not use it during pregnancy or breastfeeding unless your doctor says it is fine.')]),
+                            ('Can I use the Night Cream during pregnancy?', 'The Night Cream contains retinol (vitamin A) and salicylic acid. Do not use it during pregnancy or breastfeeding unless your doctor says it is fine.'),
+                            ('Do I use the Face Wash in the morning too?', 'Yes. Use the Face Wash morning and night, then sunscreen in the morning. The Night Cream is for night only.'),
+                            ('Is the Glow Duo good for oily skin?', 'Yes. Oily and combination skin usually like a foaming wash, and a pea-sized amount of the Night Cream is enough. Start the cream 2 to 3 nights a week.')]),
+    'cream': _soon_faq(None, [('Can I use the Night Cream in the morning?', 'No. It contains retinol and salicylic acid, so use it at night only. In the morning, wash your face and apply sunscreen.'),
+                              ('Can I use it on my body, underarms or knees?', 'It is made for the face and neck. Body skin is different and covers a bigger area, so a 30 g jar would not last. See <a href="/glutathione-for-underarms-and-body/">glutathione for underarms and body</a>.'),
+                              ('Will it make my skin fair?', 'No. It may help tan and dark marks look lighter and tone look more even over 8 to 12 weeks with daily sunscreen, but it does not change your natural skin colour.'),
+                              ('How do I know my jar is genuine?', 'Buy from this website, our WhatsApp, or the Amazon and Flipkart links on this site. Read <a href="/genuine-glutanex/">how to check a genuine GlutaNex jar</a>.')]),
 }
 def _about(title, intro, who, fit, links=''):
     return '<section style="padding-top:10px"><div class="wrap"><div class="prose pdp-about"><h2>%s</h2>%s<h3>Who it is for</h3><ul>%s</ul><h3>How it fits your routine</h3>%s%s</div></div></section>' % (title, intro, ''.join('<li>%s</li>' % w for w in who), fit, links)
@@ -662,17 +671,24 @@ ABOUT_SOON = {
    '<p class="muted">Learn the routine: <a href="/how-to-use-glutathione-cream/">how to use glutathione cream</a>.</p>'),
 }
 ABOUT = {'wash': '''<section style="padding-top:10px"><div class="wrap"><div class="prose pdp-about"><h2>About the Gluta Boost Face Wash</h2>
+<p><b>The GlutaNex Gluta Boost Face Wash is a 100 ml glutathione face wash (₹399) for daily cleansing, morning and night, for all skin types.</b> It cleans away oil, sweat and sunscreen; it is rinsed off, so it does not change skin tone on its own.</p>
 <p>The GlutaNex Gluta Boost Face Wash is a <b>glutathione face wash</b> in a 100 ml pump bottle. It is a clear, foaming gel that lathers into a rich, creamy foam and rinses off cleanly, so it fits easily into a daily routine.</p>
 <h3>What is in it</h3><p>Glutathione and copper peptide lead the formula, backed by niacinamide, aloe, chamomile and panthenol. Because a wash is rinsed off, these ingredients are there to support a fresh, soft, comfortable feel after cleansing rather than to treat skin.</p>
 <h3>Who it is for</h3><ul><li>Anyone who wants a daily cleanser to go with a <a href="/glutathione-cream/">glutathione cream</a> routine.</li><li>Normal, combination and oily skin that likes a fresh, foaming wash; dry skin can wash once at night.</li><li>People who want one brand across the routine: wash, then <a href="/product/glutanex-glutathione-night-cream/">Night Cream</a>.</li></ul>
 <h3>How it fits your routine</h3><p>Morning: wash, then sunscreen. Night: wash, pat dry, then the Night Cream. Prefer a set? The <a href="/product/glutanex-glow-duo-night-cream-face-wash/">Glow Duo</a> pairs it with the Night Cream at one price.</p>
-<p class="muted">Want the full picture of what a wash can do? Read our guide to <a href="/glutathione-face-wash/">glutathione face wash</a>.</p></div></div></section>''',
+<h3>How to use it</h3><ol><li>Wet your face with plain or lukewarm water.</li><li>Pump a small amount, lather in your hands and massage for 30 to 60 seconds.</li><li>Rinse well and pat dry. Follow with sunscreen in the morning or your night cream at night.</li></ol><h3>Oily skin, dry skin and winter</h3><p>Oily or acne-prone skin can wash twice a day; do not scrub hard. Dry skin, and most skin in winter or with hard water, may feel better washing once at night and just rinsing in the morning. See <a href="/glutathione-face-wash-for-oily-skin/">glutathione face wash for oily skin</a> and <a href="/glutathione-face-wash-side-effects/">face wash side effects</a>.</p><p class="muted">Want the full picture of what a wash can do? Read our guide to <a href="/glutathione-face-wash/">glutathione face wash</a>.</p></div></div></section>''',
          'cream': '''<section style="padding-top:10px"><div class="wrap"><div class="prose pdp-about"><h2>About this glutathione face cream</h2>
 <p>The GlutaNex Night Cream is a <b>glutathione face cream</b> made for night use. Glutathione is paired with niacinamide (vitamin B3) and vitamin C, which also help the look of uneven tone, plus retinol for smoother-looking skin and hyaluronic acid and ceramides for moisture.</p>
 <h3>Who it is for</h3><ul><li>Women and men with <a href="/glutathione-cream-for-summer-tan/">tan</a>, dullness or uneven-looking tone.</li><li>Flat <a href="/glutathione-for-acne-marks/">acne marks</a> left after pimples heal.</li><li>Normal, combination and oily skin; dry skin can add a moisturiser on top.</li></ul>
 <h3>What to expect</h3><p>A smoother feel in 2 to 4 weeks, a fresher look in 4 to 8 weeks, and lighter-looking tan and marks in 8 to 12 weeks, with sunscreen every morning. It does not change your natural skin colour. See <a href="/how-long-does-glutathione-take-to-work/">how long glutathione cream takes to work</a>.</p>
 <h3>Who should not use it</h3><p>It contains retinol and salicylic acid, so avoid it during pregnancy or breastfeeding unless your doctor approves, and ask a dermatologist first if you use prescription creams or have <a href="/glutathione-for-melasma/">melasma</a>.</p>
-<p class="muted">Comparing creams? Use our <a href="/best-glutathione-cream-in-india/">checklist for the best glutathione cream in India</a>.</p></div></div></section>'''}
+<h3>How to start, night by night</h3><ol><li><b>Weeks 1 to 2:</b> patch test, then use it 2 to 3 nights a week on a clean, dry face. A pea-sized amount covers the face and neck.</li><li><b>Weeks 3 to 4:</b> if your skin feels comfortable, move to every other night.</li><li><b>After that:</b> nightly only if there is no dryness or stinging. Sunscreen every morning, always.</li></ol><h3>What to use with it, and what to keep apart</h3><ul><li><b>Fine together:</b> a gentle face wash, a plain moisturiser on top for dry skin, and sunscreen in the morning.</li><li><b>Keep to other nights, or skip:</b> other retinol creams, AHA or BHA acids, scrubs and peels.</li><li><b>Wait 24 to 48 hours:</b> after waxing, threading or a facial. See <a href="/glutathione-cream-after-waxing-threading/">glutathione cream after waxing or threading</a>.</li></ul><h3>In Indian weather</h3><p>In winter, dry air can make retinol feel stronger: use it every other night and add a moisturiser on top (<a href="/glutathione-cream-in-winter/">glutathione cream in winter</a>). In summer and the monsoon, a thin layer is enough, and sunscreen matters even more.</p><p class="muted">Comparing creams? Use our <a href="/best-glutathione-cream-in-india/">checklist for the best glutathione cream in India</a>.</p></div></div></section>'''}
+ABOUT['duo'] = '''<section style="padding-top:10px"><div class="wrap"><div class="prose pdp-about"><h2>About the Glow Duo glutathione combo</h2>
+<p><b>The Glow Duo is a glutathione cream and face wash combo: the GlutaNex Glutathione Night Cream (30 g) and the Gluta Boost Face Wash (100 ml) for ₹2,699, ₹199 less than buying both.</b> Wash morning and night, use the cream at night only, and wear sunscreen every morning.</p>
+<div class="tbl"><table><thead><tr><th>Step</th><th>Morning</th><th>Night</th></tr></thead><tbody><tr><td>1. Cleanse</td><td>Gluta Boost Face Wash</td><td>Gluta Boost Face Wash, then pat dry</td></tr><tr><td>2. Night cream</td><td>Nothing (the cream is night-only)</td><td>Night Cream, pea-sized, 2 to 3 nights a week at first</td></tr><tr><td>3. Protect</td><td>Sunscreen</td><td>A plain moisturiser on top if skin feels dry</td></tr></tbody></table></div>
+<h3>Who it is for</h3><ul><li>Anyone starting a glutathione routine who wants the wash and cream from one brand in one order.</li><li>Normal, combination and oily skin; dry skin can wash once a day and add a moisturiser.</li><li>A gift for someone who likes simple two-step skincare (see <a href="/skincare-gift-sets-india/">skincare gift sets</a>).</li></ul>
+<h3>Who should not use the Night Cream</h3><p>It contains retinol and salicylic acid, so avoid it during pregnancy or breastfeeding unless your doctor approves, and skip it on broken, sunburnt or freshly waxed skin.</p>
+<p class="muted">Want to know what each step does? Read <a href="/glutathione-face-wash/">what a glutathione face wash can do</a> and <a href="/how-to-use-glutathione-cream/">how to use glutathione cream</a>.</p></div></div></section>'''
 BUY_TPL = '''    <div class="qty-row"><div class="qty" data-qty><button type="button" data-dec aria-label="Less">−</button><output>1</output><button type="button" data-inc aria-label="More">+</button></div><span class="muted" style="font-size:.88rem">In stock</span></div>
     <div class="acts"><button class="btn ghost" type="button" data-add="%(id)s" data-useqty>Add to cart</button><button class="btn" type="button" data-buy="%(id)s" data-useqty>Buy now</button><a class="btn wa" href="https://wa.me/%(wa)s?text=%(watext)s" target="_blank" rel="noopener">%(waimg)s Order on WhatsApp</a></div>
     <p class="eta" data-eta hidden></p>

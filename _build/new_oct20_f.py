@@ -95,6 +95,7 @@ OCT20_F = [
 </tbody></table></div>
 <p>The timing is a rough guide. Indian summers, outdoor work and two-wheeler commutes speed up the return of tan; staying mostly indoors slows it.</p>
 
+<p>Not sure what counts as a result? Our guide to <a href="/glutathione-cream-results/">glutathione cream results, week by week</a> sets realistic expectations.</p>
 <h2>Why there is no "rebound"</h2>
 <p>Some people worry that stopping will make skin darker than before. That fear usually comes from two very different things:</p>
 <ul><li><b>Illegal "fairness" creams with steroids.</b> Unlabelled creams containing steroids can cause redness, thinning and a flare when stopped. That is a steroid problem, not a glutathione one, and those creams should be stopped with a doctor's help.</li>

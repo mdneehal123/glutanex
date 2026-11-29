@@ -117,8 +117,20 @@ OCT20_A = [
 <li><b>Are your photos like for like?</b> Compare pictures taken in the same light and place, not a bathroom selfie with a sunny-day photo.</li>
 <li><b>Is it the right kind of mark?</b> Old acne marks, melasma and deep spots may need prescription care. A dermatologist can tell you which type you have and what is likely to help.</li></ul>
 <p>A plateau after 12 weeks often means you have reached what a cosmetic cream can do. From there, the routine is about keeping the result, mainly through sun protection.</p>
-<h2>What results will never look like</h2><p>A cream will not make you a different skin colour, and it should not try to. The honest goal is skin that looks healthier, smoother and more even than it did when you started. If that is the result you get, the cream is working. For the basics, read <a href="/glutathione-cream/">what glutathione cream can and cannot do</a>.</p>''',
-         faq=[("Why am I not seeing results from glutathione cream?",
+<h2>What results will never look like</h2><p>A cream will not make you a different skin colour, and it should not try to. The honest goal is skin that looks healthier, smoother and more even than it did when you started. If that is the result you get, the cream is working. For the basics, read <a href="/glutathione-cream/">what glutathione cream can and cannot do</a>.</p>
+<h2>Cream results vs tablet and injection claims</h2><p>Many dramatic "results" shared online come from tablets or injections, not creams. A cream works only where you apply it and its effects are modest. Injections carry real safety risks and are not something to try for skin tone. If you are weighing the three, read <a href="/glutathione-cream-vs-tablets-vs-injections/">glutathione cream vs tablets vs injections</a>, and speak to a doctor before taking any supplement.</p>
+<h2>A realistic 12-week result, in one list</h2><ul>
+<li>Skin feels smoother and more hydrated.</li>
+<li>Recent tan on the face and neck looks lighter.</li>
+<li>Some flat acne marks look less noticeable.</li>
+<li>Tone looks more even in your own like-for-like photos.</li>
+<li>Your natural skin colour is unchanged, and that is expected.</li></ul>
+<p>If you reach this point, keep the routine simple: night cream as often as your skin is comfortable, and sunscreen every morning. For the next step, see <a href="/what-happens-when-you-stop-glutathione-cream/">what happens when you stop glutathione cream</a>.</p>''',
+         faq=[("Is it normal to see no results in the first month?",
+               "Yes. Weeks 1 to 4 are mostly about texture and hydration. Judge tan and marks at week 8, and give it a full 12 weeks with daily sunscreen."),
+              ("Do glutathione cream results show faster on the face than the body?",
+               "Usually yes. Facial skin is thinner and renews faster, and it is easier to protect from the sun every day."),
+              ("Why am I not seeing results from glutathione cream?",
                "The usual reasons are skipping sunscreen, using the cream only now and then, judging before 8 weeks, or having melasma or very old marks, which respond slowly. If nothing has changed after 12 weeks, see a dermatologist."),
               ("Do glutathione cream results last?",
                "Lighter-looking tan stays lighter only while you keep protecting your skin from the sun. Without sunscreen, tan comes back."),
@@ -204,6 +216,7 @@ OCT20_A = [
 <li><b>Salicylic acid also raises sun sensitivity</b> as it loosens dead skin cells.</li>
 <li><b>Fewer distractions.</b> No sweat, makeup, dust or sunscreen on top, so the cream stays where you put it for hours.</li></ul>
 <p>Glutathione on its own is not a problem in daylight, and studies have used it in different routines (%(review)s). It is the retinol and acid in this formula that make it night only. More on the difference: <a href="/retinol-vs-glutathione/">retinol vs glutathione</a> and <a href="/glutathione-night-cream/">glutathione night cream</a>.</p>
+<p>For example, the <a href="/product/glutanex-glutathione-night-cream/">GlutaNex Glutathione Night Cream</a> is night-only because it contains retinol and salicylic acid.</p>
 <h2>A simple morning and night routine</h2><div class="tbl"><table><thead><tr><th>Step</th><th>Morning</th><th>Night</th></tr></thead><tbody>
 <tr><td>1. Cleanse</td><td>Gentle face wash, or just water if skin is dry</td><td>Remove makeup and sunscreen, then a gentle face wash such as %(wash)s</td></tr>
 <tr><td>2. Dry</td><td>Pat dry with a clean towel</td><td>Pat dry and wait a minute; actives on damp skin can sting more</td></tr>

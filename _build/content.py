@@ -24,6 +24,7 @@ GUIDES = [
          desc='Glutathione benefits for skin explained simply: antioxidant support, brighter and more even-looking skin, what the studies show, and realistic timelines.',
          body='''<p>Glutathione's main benefit in skincare is helping skin look <b>brighter and more even</b> over time, as part of a routine with daily sunscreen. Here is what that means in practice.</p>
 <h2>1. Antioxidant support</h2><p>Glutathione is one of the body's own antioxidants. In skincare, antioxidants are used to help skin cope with daily stress from sun and pollution, which contributes to dullness and uneven tone.</p>
+<p>For a realistic timeline, see <a href="/glutathione-cream-results/">glutathione cream results before and after</a>.</p>
 <h2>2. Brighter, more even-looking skin</h2><p>Glutathione is studied for its effect on melanin, the pigment behind tan and dark spots. In a small placebo-controlled study (%(study)s), a 2%% glutathione lotion used twice daily gave a modest, gradual improvement in skin tone over 10 weeks.</p>
 <h2>3. Smoother-feeling skin</h2><p>The same study also reported better skin moisture and smoothness in later weeks. Much of this also comes from the cream base itself and from regular moisturising.</p>
 <h2>What to expect, realistically</h2><div class="tbl"><table><thead><tr><th>Time</th><th>What you may notice</th></tr></thead><tbody><tr><td>Week 1–2</td><td>Skin feels softer and more comfortable</td></tr><tr><td>Week 4–6</td><td>Skin may look a little brighter and more even</td></tr><tr><td>Week 8+</td><td>Dark spots and tan may look lighter, with daily sunscreen</td></tr></tbody></table></div>
@@ -46,6 +47,7 @@ GUIDES = [
          desc='How to use glutathione cream on the face: when and how often to apply, how much, layering with serum and sunscreen, how long to use it and mistakes to avoid.',
          body='''<p>Use glutathione cream at night on clean, dry skin, and use sunscreen every morning. That's the whole routine. It is the routine our <a href="/">glutathione cream for face</a> is made for.</p>
 <h2>Night routine</h2><ol><li><b>Cleanse:</b> wash your face with a gentle cleanser such as %(wash)s and pat dry.</li><li><b>Apply:</b> take a pea-sized amount and dot it on forehead, cheeks and chin, then smooth over face and neck. Avoid the eyes.</li><li><b>Let it absorb:</b> give it a few minutes before lying down.</li></ol>
+<p>Want the wash and the cream together? The <a href="/product/glutanex-glow-duo-night-cream-face-wash/">Glow Duo combo</a> has both at one price.</p>
 <h2>Morning</h2><p>Cleanse, then apply a broad-spectrum sunscreen (SPF 30 or higher). Sun exposure keeps creating new tan and dark spots, so this step protects the work of the night.</p>
 <h2>Good pairings</h2><ul><li><b>Niacinamide:</b> a gentle, well-studied ingredient often used with glutathione.</li><li><b>Vitamin C:</b> another antioxidant; use it in the morning if you have it.</li><li><b>A simple moisturiser:</b> if your skin feels dry.</li></ul>
 <h2>Mistakes to avoid</h2><ul><li>Using a thick layer: more cream does not work faster.</li><li>Skipping sunscreen.</li><li>Layering extra strong products on top. The GlutaNex Night Cream already contains retinol and salicylic acid, so skip other retinol, AHA/BHA or peel products on the same night.</li><li>Going every night from day one: start 2 to 3 nights a week for the first two weeks.</li><li>Changing products every week: give one routine 6 to 8 weeks.</li></ul>
@@ -62,6 +64,7 @@ GUIDES = [
 <tr><td>Who should use it</td><td>Most adults, after a patch test</td><td>Only with medical advice</td><td>Avoid for cosmetic use</td></tr>
 </tbody></table></div>
 <h2>Why we recommend against injections for skin</h2><p>The %(fda)s stated that injectable skin-lightening products may be unsafe and ineffective, may contain unknown substances, and that unsafe injections can spread infection. No injectable product is approved for skin lightening.</p>
+<p>For the cream on its own, see <a href="/does-glutathione-cream-really-work/">whether glutathione cream really works</a>, and what results look like.</p>
 <h2>What about tablets?</h2><p>Glutathione supplements are widely sold, but evidence for visible skin changes is mixed. If you are considering them, talk to a doctor, especially if you take other medicines or are pregnant.</p>
 <h2>The simple approach</h2><p>A gentle face wash, a glutathione cream at night and sunscreen every morning. See <a href="/how-to-use-glutathione-cream/">how to use glutathione cream</a>.</p>'''),
     dict(slug='glutathione-and-niacinamide', title='Glutathione with niacinamide and vitamin C', short='Glutathione + niacinamide',
