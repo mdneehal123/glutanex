@@ -33,12 +33,17 @@ PREMIUM07 = [
 <tr><td>Anniversary</td><td>Glow Trio, with a handwritten note in your own packaging</td></tr>
 <tr><td>Birthday</td><td>Glow Trio, or the %(uduolink)s if she already has a body wash she loves</td></tr>
 <tr><td>Before her wedding</td><td>Send 8 to 12 weeks early; see the <a href="/glutathione-wedding-skincare-kit/">wedding skincare plan</a></td></tr>
-<tr><td>Karva Chauth, Diwali, Valentine's Day</td><td>Glow Trio</td></tr>
+<tr><td>Christmas, New Year, Valentine's Day</td><td>Glow Trio</td></tr>
 </tbody></table></div>
+
+<h2>Order in time for Christmas and New Year</h2>
+<p>Orders are packed in 1 to 2 business days and usually delivered in 3 to 7 business days, so allow about two weeks. For <b>Christmas (Friday 25 December)</b>, order by about 11 December; for <b>New Year's Day (Friday 1 January 2027)</b>, by about 18 December. Couriers can be slower around the holidays, so earlier is safer. If the date is close, message us on WhatsApp before ordering and we will tell you honestly whether it is likely to arrive in time.</p>
+<p>A winter gift is also a good moment to add a note: the Night Cream is for night use only, sunscreen goes on every morning, and in dry winter weather a moisturiser on top helps. See <a href="/glutathione-cream-in-winter/">glutathione cream in winter</a>.</p>
 
 <p class="muted">Pregnant or breastfeeding? Gift the <a href="/product/glutanex-face-wash-shower-gel-combo/">Face Wash + Shower Gel combo</a> instead; the Night Cream contains retinol.</p>
 ''',
-         faq=[("Can I send the gift directly to her?", "Yes. Enter her name, address and phone number at checkout and choose online payment so she is not asked to pay at the door."),
+         faq=[("Will it arrive before Christmas?", "Usually, if you order by about 11 December. Packing takes 1 to 2 business days and delivery 3 to 7 business days, and couriers can be slower around the holidays. Message us on WhatsApp if the date is close."),
+              ("Can I send the gift directly to her?", "Yes. Enter her name, address and phone number at checkout and choose online payment so she is not asked to pay at the door."),
               ("How long does delivery take?", "Orders are packed in 1 to 2 business days and usually delivered in 3 to 7 business days."),
               ("Does it suit all skin types?", "The face wash and shower gel suit most skin types. The Night Cream has retinol, so she should start 2 to 3 nights a week.")]),
 
@@ -136,12 +141,21 @@ PREMIUM07 = [
 
 <h2>How bulk orders work</h2>
 <ol><li>Message us on WhatsApp with the sets, quantity and timeline.</li><li>Tell us whether to deliver to one office or to individual addresses (send a list).</li><li>We confirm stock, dispatch dates and payment, and share tracking for every parcel.</li></ol>
-<p>Order 3 to 4 weeks before Diwali or year-end so every parcel arrives on time.</p>
+<p>Order 3 to 4 weeks before the date you need the gifts, so every parcel arrives on time.</p>
+
+<h2>Year-end, New Year and Sankranti timeline</h2>
+<div class="tbl"><table><thead><tr><th>Occasion</th><th>Date</th><th>Message us by</th></tr></thead><tbody>
+<tr><td>Year-end and Christmas gifts</td><td>Friday 25 December</td><td>First week of December</td></tr>
+<tr><td>New Year gifts</td><td>Friday 1 January 2027</td><td>Around 7 December</td></tr>
+<tr><td>Lohri, Makar Sankranti, Pongal</td><td>14 and 15 January 2027 (varies by state)</td><td>Around 15 December</td></tr>
+</tbody></table></div>
+<p>Many offices close between Christmas and New Year, so for office deliveries, check that someone will be there to receive the parcels, or ship to home addresses instead.</p>
 
 <h2>Why it works as a gift</h2>
 <ul><li>Useful every day, for every gender.</li><li>Rinse-off products (face wash, shower gel) suit almost everyone.</li><li>Free delivery across India.</li></ul>
 ''',
-         faq=[("Is there a minimum order for corporate gifting?", "No fixed minimum. Message us on WhatsApp for any quantity."),
+         faq=[("Is it too late to order year-end corporate gifts?", "Not always. Message us on WhatsApp with the quantity, addresses and date. We will confirm stock and a realistic dispatch date before you pay, and say honestly if the date is too close."),
+              ("Is there a minimum order for corporate gifting?", "No fixed minimum. Message us on WhatsApp for any quantity."),
               ("Can you deliver to many cities?", "Yes, anywhere we ship in India, with tracking for each parcel."),
               ("Do you provide a GST invoice?", "Message us on WhatsApp with your company details and we will confirm the invoice.")]),
 ]

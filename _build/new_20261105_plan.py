@@ -36,6 +36,15 @@ PLAN05 = [
 <tr><td>Last 3 nights</td><td>Skip the night cream if your skin is at all dry or sensitive; use a plain moisturiser instead.</td></tr>
 </tbody></table></div>
 
+<h2>Wedding this season? Count back from your date</h2>
+<div class="tbl"><table><thead><tr><th>Your wedding</th><th>What to do now (December)</th></tr></thead><tbody>
+<tr><td>In December</td><td>You are in the last few weeks. Do not start anything new; keep washing, moisturising and wearing sunscreen. Use a plain moisturiser if winter air makes skin dry.</td></tr>
+<tr><td>Late January</td><td>About 7 weeks away. Start only if you can patch test now and begin the night cream slowly; otherwise keep to products you already use.</td></tr>
+<tr><td>February</td><td>8 to 12 weeks away: a good time to start the full plan above.</td></tr>
+<tr><td>March or later</td><td>No rush. Start in January, and protect your skin from winter dryness meanwhile.</td></tr>
+</tbody></table></div>
+<p>Many families avoid wedding dates from mid-December to mid-January, so a lot of functions cluster in early December and again from late January. In north India these weeks are also cold and dry: a richer moisturiser on top of the night cream helps. See <a href="/glutathione-cream-in-winter/">glutathione cream in winter</a>.</p>
+
 <h2>For grooms</h2>
 <p>The same plan works. Shaving and the night cream can both irritate, so shave in the morning and apply the cream at night, not on freshly nicked skin. Helmet and bike tan on the forehead and neck responds best to daily sunscreen. See <a href="/glutathione-cream-for-men/">glutathione cream for men</a>.</p>
 
@@ -43,7 +52,8 @@ PLAN05 = [
 <ul><li>Starting anything new in the last 2 weeks.</li><li>Lemon, bleach creams or "instant fair" packs: they irritate and can leave patches.</li><li>Layering retinol with other retinol, AHA or BHA products on the same night.</li><li>Skipping sunscreen on haldi, mehendi and outdoor days.</li></ul>
 <p class="muted">Pregnant or breastfeeding? Do not use the night cream (it contains retinol) unless your doctor approves. See also <a href="/glutathione-before-wedding/">our 12-week wedding plan</a>.</p>
 ''',
-         faq=[("Is the Glow Trio a good wedding gift?", "Yes. It is the full GlutaNex range in one box, with free shipping and Cash on Delivery. Send it 8 weeks or more before the wedding so there is time to use it."),
+         faq=[("My wedding is in February. When should I start?", "Start in December. That gives about 8 to 12 weeks: patch test first, use the night cream 2 to 3 nights a week at first, and wear sunscreen every morning."),
+              ("Is the Glow Trio a good wedding gift?", "Yes. It is the full GlutaNex range in one box, with free shipping and Cash on Delivery. Send it 8 weeks or more before the wedding so there is time to use it."),
               ("Should I get a facial before the wedding?", "If you like facials, have the last one 2 to 3 weeks before, not in the final week, so any redness has time to settle."),
               ("Can I use the night cream on my body?", "It is made for the face. For arms, neck and back use the body wash daily and sunscreen on exposed skin.")]),
 

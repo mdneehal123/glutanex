@@ -110,6 +110,13 @@ NOV05 = [
 <li><b>Skipping sunscreen</b> because the sun is hidden behind haze.</li>
 <li><b>Hot water baths</b> on the face, which strip oil in cold weather.</li></ul>
 
+<h2>December and January: the hardest weeks</h2>
+<p>In many north Indian cities, cold nights and fog trap smoke and dust close to the ground, so December and January often bring some of the worst-air days of the year. New Year's Eve fireworks and Lohri bonfires (Thursday 14 January 2027) add smoke for a night or two.</p>
+<ul><li><b>Check the AQI</b> on a weather or air-quality app. On very poor days, keep your routine minimal: one gentle wash, moisturiser, and skip strong actives if skin stings.</li>
+<li><b>After a smoky night out,</b> wash your face before bed, even if it is late, then use a plain moisturiser if skin feels raw.</li>
+<li><b>Foggy mornings still need sunscreen.</b> Fog and haze do not block all UV.</li>
+<li><b>Heaters plus smog</b> dry the skin from both sides. Keep the heater away from your face; see the cold-air row in the table above.</li></ul>
+
 <h2>Adjust by skin type</h2>
 <div class="tbl"><table><thead><tr><th>Skin type</th><th>Smog-season tip</th></tr></thead><tbody>
 <tr><td>Oily or acne-prone</td><td>Evening wash is non-negotiable; a light moisturiser still helps. See <a href="/glutathione-for-oily-skin/">glutathione for oily skin</a></td></tr>
@@ -124,5 +131,6 @@ NOV05 = [
          faq=[("Is double cleansing needed in polluted cities?", "Not always. One thorough, gentle wash with a full minute of massage is enough for most people. Double cleanse only on days with heavy makeup or water-resistant sunscreen, and keep it gentle."),
               ("Can pollution cause pimples?", "Dust, sweat and leftover sunscreen can clog pores, especially on oily skin. A gentle evening wash and a non-heavy moisturiser help; see a dermatologist for painful or persistent acne."),
               ("Should I use glutathione cream in the morning against smog?", "Not GlutaNex Night Cream: it has retinol and salicylic acid, so it is for night use only. In the morning, use moisturiser and sunscreen."),
+              ("Do I need sunscreen on a foggy or smoggy day?", "Yes. Fog and haze scatter sunlight but do not block all UV, so tan and uneven tone can still build. Apply SPF 30 or higher every morning."),
               ("Does smog cause tan?", "Smog itself does not tan skin, but UV still passes through haze, so tan and uneven tone can build in winter if you skip sunscreen.")]),
 ]
