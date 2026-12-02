@@ -697,8 +697,8 @@ BUY_TPL = '''    <div class="qty-row"><div class="qty" data-qty><button type="bu
 SOON_TPL = '''<div class="soon-box"><span class="soon-badge">🚀 Launching soon</span><p><b>Not on sale yet.</b> Join the waitlist for 10%% off at launch, or just tap the button and we will message you on WhatsApp the moment %(short)s is ready. No payment, no commitment.</p>%(wlform)s<div class="acts">%(notify)s</div><p class="soon-alt">Want to start today? <a href="/product/glutanex-glutathione-night-cream/">Buy the Glutathione Night Cream</a>: free shipping and Cash on Delivery.</p></div>'''
 for p in PRODUCTS:
     off = pct(p)
-    thumbs = ''.join('<button type="button" data-src="%s"%s aria-label="Picture %d"><img src="%s" alt="" width="78" height="78" loading="lazy"></button>' % (
-        im(i), ' class="on"' if n == 0 else '', n + 1, im(i)) for n, i in enumerate(p['imgs']))
+    thumbs = ''.join('<button type="button" data-src="%s"%s aria-label="Picture %d"><img src="%s" alt="%s (picture %d)" width="78" height="78" loading="lazy"></button>' % (
+        im(i), ' class="on"' if n == 0 else '', n + 1, im(i), html.escape(SEO_IMG.get(i, i).replace('-', ' ').capitalize().replace('Glutanex', 'GlutaNex').replace('glutanex', 'GlutaNex')), n + 1) for n, i in enumerate(p['imgs']))
     tabs = TABS[p['id']] + [SHIP_TAB]
     faq_items = SOON_FAQ[p['id']] if p.get('soon') else ((SOON_FAQ[p['id']][1:-1] if p['id'] in SOON_FAQ else []) + PDP_FAQ + (CREAM_FAQ if p['id'] in ('cream', 'duo') else []))
     others = [q for q in PRODUCTS if q['id'] != p['id']]
