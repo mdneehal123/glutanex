@@ -239,6 +239,11 @@
   "mod": "2026-11-23",
   "pub": "2026-11-22"
  },
+ "/glutathione-cream-after-peeling-solution/": {
+  "h": "60e4d2862321fd90",
+  "mod": "2026-12-05",
+  "pub": "2026-12-05"
+ },
  "/glutathione-cream-after-shaving/": {
   "h": "5a896eed8de64b78",
   "mod": "2026-11-22",
@@ -394,6 +399,11 @@
   "mod": "2026-11-10",
   "pub": "2026-11-09"
  },
+ "/glutathione-cream-with-amla/": {
+  "h": "8b5af698f0fcb908",
+  "mod": "2026-12-05",
+  "pub": "2026-12-05"
+ },
  "/glutathione-cream-with-argan-oil/": {
   "h": "fd3349758276553a",
   "mod": "2026-11-28",
@@ -405,8 +415,8 @@
   "pub": "2026-11-25"
  },
  "/glutathione-cream-with-banana/": {
-  "h": "afaf07e959bf785f",
-  "mod": "2026-12-04",
+  "h": "35ca854e8ed0f845",
+  "mod": "2026-12-05",
   "pub": "2026-12-04"
  },
  "/glutathione-cream-with-beetroot/": {
@@ -615,8 +625,8 @@
   "pub": "2026-10-20"
  },
  "/glutathione-cream-with-vitamin-e-capsule/": {
-  "h": "70f01484290c5b7c",
-  "mod": "2026-12-04",
+  "h": "57e838c9c5954d44",
+  "mod": "2026-12-05",
   "pub": "2026-12-04"
  },
  "/glutathione-cream/": {
@@ -730,8 +740,8 @@
   "pub": "2026-10-20"
  },
  "/glutathione-guides/": {
-  "h": "f1d0a194a1d4f754",
-  "mod": "2026-12-04",
+  "h": "2a0daa7d4e9be49b",
+  "mod": "2026-12-05",
   "pub": "2026-10-11"
  },
  "/glutathione-in-pregnancy/": {
