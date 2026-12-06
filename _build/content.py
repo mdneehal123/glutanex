@@ -20,8 +20,8 @@ GUIDES = [
 <p>%(cream)s is GlutaNex's glutathione cream for the night routine.</p>'''),
     dict(slug='glutathione-benefits-for-skin', title='Glutathione benefits for skin', short='Benefits for skin',
          blurb='What glutathione can do for skin, and what it cannot.',
-         seo='Glutathione Benefits for Skin: What It Does & What Research Shows',
-         desc='Glutathione benefits for skin explained simply: antioxidant support, brighter and more even-looking skin, what the studies show, and realistic timelines.',
+         seo='Glutathione Benefits for Skin: What It Can and Cannot Do',
+         desc='Glutathione benefits for skin and face: antioxidant support, a brighter, more even-looking tone, what Indian and global studies show, and how to use it well.',
          body='''<p>Glutathione's main benefit in skincare is helping skin look <b>brighter and more even</b> over time, as part of a routine with daily sunscreen. Here is what that means in practice.</p>
 <h2>1. Antioxidant support</h2><p>Glutathione is one of the body's own antioxidants. In skincare, antioxidants are used to help skin cope with daily stress from sun and pollution, which contributes to dullness and uneven tone.</p>
 <p>For a realistic timeline, see <a href="/glutathione-cream-results/">glutathione cream results before and after</a>.</p>
@@ -54,8 +54,8 @@ GUIDES = [
 <p>Products: %(cream)s · %(wash)s</p>'''),
     dict(slug='glutathione-cream-vs-tablets-vs-injections', title='Glutathione cream vs tablets vs injections', short='Cream vs tablets vs injections',
          blurb='The honest differences, including the safety warnings.',
-         seo='Glutathione Cream vs Tablets vs Injections: Which Is Safe?',
-         desc='Glutathione cream vs tablets vs injections compared: how each is used, what the evidence says, injection safety warnings, and which suits skincare.',
+         seo='Glutathione Cream vs Tablets vs Injections: Which Is Safer?',
+         desc='Glutathione cream vs tablets vs injections in India: how each is used, what studies found, safety warnings on injections, and which suits a skincare routine.',
          body='''<p>For everyday skincare, a <b>glutathione cream or face wash</b> is the simple, low-risk option. Tablets are supplements with mixed evidence, and injections carry real safety risks.</p>
 <div class="tbl"><table><thead><tr><th></th><th>Cream / face wash</th><th>Tablets</th><th>Injections</th></tr></thead><tbody>
 <tr><td>What it is</td><td>Cosmetic applied to skin</td><td>Oral supplement</td><td>Medical procedure</td></tr>

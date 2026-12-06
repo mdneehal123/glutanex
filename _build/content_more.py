@@ -186,7 +186,8 @@ NEW_GUIDES = [
 <h2>Glutathione injections</h2><p>The %(fda)s warned that injectable skin-lightening products may be unsafe or ineffective and may contain unknown ingredients. The Indian Journal of Dermatology review (%(ijdvl)s) noted that no clinical trial supports IV glutathione for skin lightening, listed reported concerns, and advised dermatologists against using it for this purpose. Fake or contaminated injections sold online or in salons add further risk.</p>
 <h2>Who should be careful</h2><ul><li>Pregnant or breastfeeding women (and avoid retinol products unless a doctor approves).</li><li>People with eczema, rosacea, or very sensitive or broken skin.</li><li>Anyone using prescription creams for acne or pigmentation.</li></ul>
 <h2>How to patch test</h2><ol><li>Apply a little behind the ear or on the inner arm.</li><li>Wait 24 hours.</li><li>No redness or itching? Start on the face, slowly.</li></ol>
-<h2>Stop and see a doctor if</h2><ul><li>Redness, burning or itching does not settle within a few days.</li><li>You develop swelling, a rash or blisters.</li><li>Your skin becomes patchy, much lighter in areas, or thin and sensitive.</li></ul>''',
+<h2>Stop and see a doctor if</h2><ul><li>Redness, burning or itching does not settle within a few days.</li><li>You develop swelling, a rash or blisters.</li><li>Your skin becomes patchy, much lighter in areas, or thin and sensitive.</li></ul>
+<p>How the safety of each form compares: <a href="/glutathione-cream-vs-tablets-vs-injections/">glutathione cream vs tablets vs injections</a>.</p>''',
          faq=[('Is glutathione cream safe for daily use?', 'For most adults, yes, when used as directed. Patch test first. Creams that also contain retinol should be introduced slowly and used at night.'),
               ('Are glutathione injections safe?', 'Regulators have warned against injectable skin-lightening products, and no clinical trial supports IV glutathione for skin lightening. Avoid them for cosmetic use.'),
               ('Can I use glutathione cream during pregnancy?', 'Ask your doctor first. The GlutaNex Night Cream contains retinol and salicylic acid and should not be used during pregnancy or breastfeeding unless a doctor approves.')]),
@@ -243,7 +244,8 @@ NEW_GUIDES = [
 </tbody></table></div>
 <p>Cooking reduces the glutathione in vegetables, so include some raw or lightly cooked options, such as salads, kachumber and fruit.</p>
 <h2>Habits that protect glutathione</h2><ul><li><b>Sleep</b> 7 to 8 hours.</li><li><b>Exercise</b> regularly, without overtraining.</li><li><b>Limit alcohol and avoid smoking</b>, both of which use up glutathione.</li><li><b>Protect your skin from the sun</b> to reduce oxidative stress.</li></ul>
-<h2>Food, skin and realistic expectations</h2><p>A good diet supports your body's antioxidant defences, but food alone will not visibly change pigmentation. For skin, combine a balanced diet with a topical routine: a glutathione cream at night such as %(cream)s and sunscreen every morning.</p>''',
+<h2>Food, skin and realistic expectations</h2><p>A good diet supports your body's antioxidant defences, but food alone will not visibly change pigmentation. For skin, combine a balanced diet with a topical routine: a glutathione cream at night such as %(cream)s and sunscreen every morning.</p>
+<p>For what glutathione can and cannot do when applied to the skin, read <a href="/glutathione-benefits-for-skin/">glutathione benefits for skin</a>.</p>''',
          faq=[('Which food has the most glutathione?', 'Spinach, okra, asparagus and avocado contain glutathione directly, while garlic, onion, broccoli and protein foods supply its building blocks.'),
               ('Does eating glutathione-rich food lighten skin?', 'A healthy diet supports overall skin health, but food alone will not noticeably change pigmentation.')]),
 ]
@@ -281,8 +283,15 @@ EXPAND = {
 <tr><td>Brighter, more even-looking tone</td><td>Moderate: small controlled studies (%(study)s, %(oral)s)</td></tr>
 <tr><td>Hydration and smoothness</td><td>Limited: reported in one topical study</td></tr>
 <tr><td>Wrinkles and elasticity</td><td>Limited: mixed oral results</td></tr>
-</tbody></table></div>''',
-        faq=[('What are the main benefits of glutathione for skin?', 'Antioxidant protection, a brighter and more even-looking tone with regular use, and a smoother, more hydrated feel.'),
+</tbody></table></div>
+<h2>Glutathione benefits for the face vs the body</h2><p>On the <b>face</b>, a leave-on glutathione cream used at night is the form the research tested, and the face is where most people look for a brighter, more even tone: tan on the cheeks and forehead, acne marks and dullness. On the <b>body</b>, tan on the arms, neck and feet responds mostly to sunscreen, covering up, gentle washing and moisturiser; a small face-cream jar is not made for large areas. See <a href="/glutathione-for-underarms-and-body/">glutathione for underarms and body</a> and the <a href="/body-tan-removal-routine/">body tan routine</a>.</p>
+<h2>Which form gives these benefits?</h2><ul><li><b>Cream or serum (leave-on):</b> stays on the skin, which is what the topical study used. The simplest everyday choice.</li><li><b>Soap, face wash or shower gel:</b> rinses off within a minute, so it mainly cleans; useful alongside a cream, not instead of it.</li><li><b>Tablets:</b> small oral studies showed modest, mixed changes; take them only with a doctor's advice.</li><li><b>Injections:</b> not recommended for skin; see <a href="/glutathione-cream-vs-tablets-vs-injections/">cream vs tablets vs injections</a>.</li></ul>
+<h2>Who benefits most, and who should be careful</h2><p>People with recent tan, dullness or flat marks left by pimples usually notice the most, because these are the kinds of uneven tone that respond to steady care and sunscreen. Expect less from old sun spots and freckles. Patchy brown areas on both cheeks may be <a href="/glutathione-for-melasma/">melasma</a>, which needs a dermatologist. If you are pregnant or breastfeeding, or your cream also contains retinol or salicylic acid, ask a doctor first.</p>
+<h2>How to get the benefits: a simple routine</h2><ol><li><b>Night:</b> wash with a gentle cleanser, pat dry, apply a pea-sized amount of glutathione cream to the face and neck.</li><li><b>Morning:</b> cleanse and apply broad-spectrum SPF 30+ sunscreen; reapply when outdoors.</li><li><b>Be patient:</b> judge after 8 to 12 weeks, using photos taken in the same light.</li></ol><p>Full steps: <a href="/how-to-use-glutathione-cream/">how to use glutathione cream</a>.</p>''',
+        faq=[('Is glutathione good for acne?', 'Glutathione is not an acne treatment. It may help the flat brown marks left after pimples look lighter over weeks with sunscreen. For active acne, see a dermatologist; read glutathione for acne marks for the marks.'),
+             ('Does glutathione help with ageing skin?', 'Evidence is limited. A small oral study saw some improvement in wrinkles that was mostly not statistically significant. Sunscreen, a retinoid and a moisturiser remain the proven basics, with glutathione as a supporting antioxidant.'),
+             ('Can I get the skin benefits of glutathione from food?', 'A balanced diet supports the body\'s own antioxidant defences, but food alone has not been shown to visibly change skin tone. See glutathione-rich foods for what to eat, and use sunscreen daily.'),
+             ('What are the main benefits of glutathione for skin?', 'Antioxidant protection, a brighter and more even-looking tone with regular use, and a smoother, more hydrated feel.'),
              ('Is glutathione good for oily skin?', 'Yes. Choose a lightweight cream and pair it with a gentle face wash.')]),
     'glutathione-side-effects': dict(refs=['study', 'wesch', 'ijdvl', 'review', 'fda'], body='''
 <h2>Side effects of glutathione tablets</h2><p>Short studies of oral glutathione reported mostly mild effects such as itching or tiredness, which also appeared in placebo groups; in one 12-week study, two people had temporary changes in liver tests that settled (%(wesch)s). Tablets are supplements: speak to a doctor before taking them.</p>
@@ -327,8 +336,20 @@ EXPAND = {
              ('How much glutathione cream should I apply on my face?', 'A pea-sized amount for the face, and a little more for the neck. A thicker layer does not work faster and can irritate.')]),
     'glutathione-cream-vs-tablets-vs-injections': dict(refs=['study', 'oral', 'wesch', 'ijdvl'], body='''
 <h2>What the studies used</h2><ul><li><b>Cream:</b> a 2%% oxidised glutathione lotion for 10 weeks (%(study)s).</li><li><b>Tablets:</b> 500 mg a day for 4 weeks (%(oral)s), and 250 mg a day for 12 weeks (%(wesch)s).</li><li><b>Injections:</b> no clinical trial for skin lightening (%(ijdvl)s).</li></ul>
-<h2>Cost and convenience</h2><p>Creams are the most affordable and simplest to use every day. Injections are expensive, need repeated visits, and cheap versions may be counterfeit.</p>''',
-        faq=[('Which is better, glutathione tablets or cream?', 'For skincare, a cream is the simple, low-risk choice. Tablets have mixed evidence and should be taken only with medical advice.'),
+<h2>Cost and convenience</h2><p>Creams are the most affordable and simplest to use every day. Injections are expensive, need repeated visits, and cheap versions may be counterfeit.</p>
+<h2>Which should you choose? A quick guide</h2><div class="tbl"><table><thead><tr><th>Your situation</th><th>Sensible choice</th></tr></thead><tbody>
+<tr><td>Tan, dullness or acne marks on the face</td><td>A leave-on cream at night plus daily sunscreen</td></tr>
+<tr><td>Want to try a supplement</td><td>Speak to a doctor first, especially if you take other medicines</td></tr>
+<tr><td>Offered injections at a salon or clinic for "fairness"</td><td>Say no; see <a href="/glutathione-side-effects/">glutathione side effects</a></td></tr>
+<tr><td>Patchy brown areas on both cheeks</td><td>See a dermatologist; this may be <a href="/glutathione-for-melasma/">melasma</a></td></tr>
+<tr><td>Pregnant or breastfeeding</td><td>Ask your doctor before any glutathione product</td></tr>
+</tbody></table></div>
+<h2>Can you use a cream and tablets together?</h2><p>Some people do, but there is no good evidence that combining them gives better skin results, and tablets should only be started with a doctor's advice. If you take tablets, the skin routine stays the same: a gentle face wash, a cream at night and sunscreen every morning. Read <a href="/glutathione-tablets/">glutathione tablets</a> and <a href="/liposomal-glutathione/">liposomal glutathione</a> for what the supplement studies used.</p>
+<h2>Why sunscreen matters more than the form</h2><p>Whichever form you choose, new sun exposure keeps creating tan and dark spots. Without daily broad-spectrum SPF 30+ sunscreen, no cream, tablet or injection keeps skin looking more even. See <a href="/glutathione-cream-with-sunscreen/">glutathione cream and sunscreen</a>.</p>''',
+        faq=[('Do glutathione injections work for skin?', 'There is no clinical trial supporting injections for skin lightening, and regulators and Indian dermatologists have warned against them because of safety risks and counterfeit products. A cream with daily sunscreen is the safer route.'),
+             ('Is glutathione cream or tablets better for tan?', 'For tan, a cream at night with daily sunscreen is the simple option. Tan comes back with new sun exposure whatever form you use, so sunscreen does most of the work.'),
+             ('Can I take glutathione tablets during pregnancy?', 'Ask your doctor first. Do not start any supplement in pregnancy or while breastfeeding without medical advice.'),
+             ('Which is better, glutathione tablets or cream?', 'For skincare, a cream is the simple, low-risk choice. Tablets have mixed evidence and should be taken only with medical advice.'),
              ('Are glutathione injections approved in India for skin whitening?', 'They are not supported by clinical trials for skin lightening, and Indian dermatologists have advised against using them for this purpose.')]),
     'glutathione-and-niacinamide': dict(refs=['review'], body='''
 <h2>Why niacinamide and glutathione pair well</h2><p>Niacinamide helps reduce the transfer of pigment to the skin's surface cells and strengthens the barrier, while glutathione works earlier in melanin production and adds antioxidant protection. Together they target uneven tone from two directions, and both are generally gentle.</p>
@@ -520,6 +541,9 @@ QA_EXTRA = {
          '<p>For skincare, glutathione is a cosmetic ingredient, not a medicine.</p>'),
     ],
     'glutathione-cream-vs-tablets-vs-injections': [
+        ('Which is better: glutathione cream, tablets or injections?',
+         'For skincare, a glutathione cream is the simplest and lowest-risk choice: it stays on the skin, needs no prescription and has small studies behind it. Tablets have mixed evidence and need a doctor\'s advice. Injections are not approved for skin lightening and carry regulator warnings.',
+         ''),
         ('What is the best glutathione supplement for skin?',
          'No glutathione supplement is proven best for skin. Small studies used 250 to 500 mg a day for 4 to 12 weeks and found modest, mixed changes in skin tone. Supplements are not regulated like medicines, so speak to a doctor before taking any, especially if pregnant.',
          '<p>For skincare, a glutathione cream is the simpler, lower-risk option. Studies: %(oral)s; %(wesch)s.</p>'),
@@ -593,7 +617,8 @@ NEW_GUIDES.append(dict(slug='glutathione-tablets', title='Glutathione tablets: b
 </tbody></table></div>
 <h2>Who should not take glutathione tablets without a doctor</h2><ul><li>Pregnant or breastfeeding women.</li><li>People with liver or kidney disease, asthma, or on chemotherapy or other regular medicines.</li><li>Children and teenagers.</li></ul>
 <h2>A simpler option for skin</h2><p>If your goal is brighter, more even-looking skin, a leave-on cream puts glutathione where you want it, with no pills to swallow. %(cream)s pairs glutathione with niacinamide, vitamin C and hyaluronic acid. Use it at night with sunscreen every morning.</p>
-<p>If you settle on a cream instead, here is how to choose the <a href="/best-glutathione-cream-in-india/">best glutathione cream in India</a>.</p>''',
+<p>If you settle on a cream instead, here is how to choose the <a href="/best-glutathione-cream-in-india/">best glutathione cream in India</a>.</p>
+<p>Side-by-side comparison: <a href="/glutathione-cream-vs-tablets-vs-injections/">glutathione tablets vs cream vs injections</a>.</p>''',
     faq=[]))
 QA_EXTRA['glutathione-tablets'] = [
     ('What are the benefits of glutathione tablets?',
@@ -1108,7 +1133,8 @@ NEW_GUIDES += [
 <p>Book threading and waxing 2–3 days before the haldi or wedding, not the day before, and keep the night cream off freshly waxed or threaded skin for a day or two. Tell your makeup artist which actives you use.</p>
 <h2>For grooms too</h2><p>The same plan works for men. Shaving can make actives sting, so apply the night cream on shaved areas only once any razor irritation has settled, and use a fragrance-free moisturiser after shaving.</p>
 <h2>Only 4 weeks to go (or a function is close)?</h2><p>A cream can make skin look fresher and smoother within a few weeks, but tan and spots need longer. Focus on daily sunscreen, a gentle cleanser like %(wash)s, sleep and a steady routine rather than anything strong or new.</p>
-<h2>What to avoid before the wedding</h2><ul><li>Glutathione injections and IV "glow drips".</li><li>Bleach creams and unlabelled "fairness" creams, which may contain steroids or mercury.</li><li>A first-ever chemical peel in the final month.</li><li>Lemon, baking soda or toothpaste on the face.</li></ul>''',
+<h2>What to avoid before the wedding</h2><ul><li>Glutathione injections and IV "glow drips".</li><li>Bleach creams and unlabelled "fairness" creams, which may contain steroids or mercury.</li><li>A first-ever chemical peel in the final month.</li><li>Lemon, baking soda or toothpaste on the face.</li></ul>
+<p>Want the products in one place? See the <a href="/glutathione-wedding-skincare-kit/">wedding skincare kit for brides and grooms</a>.</p>''',
          faq=[('Can I use glutathione cream one week before my wedding?', 'If you already use it and your skin is comfortable, keep going. Do not start it for the first time in the final week; a new active can irritate.'),
               ('Is glutathione cream good for grooms?', 'Yes. The same routine works for men; apply it at night and wait until any shaving irritation has settled.'),
               ('Should I stop retinol before my wedding?', 'If you have used it comfortably for weeks, you do not need to stop. If it still makes you flaky or red, or you started it recently, stop about a week before the wedding and around any waxing, threading or facial. Never start it in the final two weeks.'),
@@ -1203,6 +1229,7 @@ NEW_GUIDES += [
 <tr><td>Cream tolerance</td><td>In the 10-week lotion study, 1 of 30 women had mild redness that cleared in two days</td></tr>
 <tr><td>Injections</td><td>No clinical trial for skin lightening; warned against by regulators (%(fda)s)</td></tr></tbody></table></div>
 <h2>What glutathione does not do</h2><p>It does not change natural skin colour, results fade without sun protection, and no cream, tablet or injection is proven to whiten skin permanently.</p>
+<p>What these facts mean in practice: <a href="/glutathione-benefits-for-skin/">glutathione benefits for skin, explained</a>.</p>
 <h2>How to cite this page</h2><p class="cite">GlutaNex. "Glutathione: key facts and figures, with sources." glutanex.co.in/glutathione-facts/. Please link to the original studies listed below as well.</p>''',
          faq=[('How long does glutathione take to work on skin?', 'In studies, changes appeared after 4 to 12 weeks. With a cream, expect a fresher look in 4 to 8 weeks and lighter-looking tan in 8 to 12 weeks, with daily sunscreen.'),
               ('What dose of glutathione was used in studies?', 'Tablet studies used 250 to 500 mg a day for 4 to 12 weeks. The best-known cream study used a 2%% oxidised glutathione lotion twice daily for 10 weeks.')]),
@@ -1248,7 +1275,8 @@ NEW_GUIDES += [
 <h2>What the research used</h2><p>The best-known study used a leave-on 2%% glutathione lotion twice daily for 10 weeks (%(study)s). A 2025 review found studies of leave-on glutathione promising but small (%(review)s). There is little evidence for soaps; <a href="/glutathione-soap-benefits/">glutathione soap benefits</a> explains what a soap can realistically do.</p>
 <h2>A simple routine</h2><ol><li>Night: cleanse with a gentle face wash such as %(wash)s.</li><li>Apply one leave-on glutathione product (a cream like %(cream)s, or a serum).</li><li>Morning: sunscreen SPF 30 or higher.</li></ol><p>Using several glutathione products at once does not speed results and adds irritation risk.</p>
 <h2>Red flags in any format</h2><p>Promises to whiten in days, no ingredient list, or no seller details.</p>
-<p>Ready to compare products? Use our checklist for the <a href="/best-glutathione-cream-in-india/">best glutathione cream in India</a>.</p>''',
+<p>Ready to compare products? Use our checklist for the <a href="/best-glutathione-cream-in-india/">best glutathione cream in India</a>.</p>
+<p>Thinking about supplements or injections instead? Read <a href="/glutathione-cream-vs-tablets-vs-injections/">glutathione cream vs tablets vs injections</a>.</p>''',
          faq=[('Can I use glutathione serum and cream together?', 'You can, but it is rarely needed. One leave-on product used consistently, with sunscreen, is simpler and gentler.'),
               ('Is glutathione face wash enough on its own?', 'It cleans and refreshes, but for a brighter, more even look you need a leave-on product and daily sunscreen.')]),
 ]
@@ -1337,7 +1365,7 @@ NEW_GUIDES += [
 
     dict(slug='glutathione-for-pigmentation', title='Glutathione for pigmentation: types, what helps and what to avoid', short='Pigmentation',
          blurb='The five common kinds of pigmentation on Indian skin, which ones a glutathione cream may help, and when to see a dermatologist.',
-         seo='Glutathione for Pigmentation: Types, What Helps, What to Avoid', desc='Can glutathione reduce pigmentation? The common types (tan, sun spots, acne marks, melasma, freckles), what helps each, how long it takes, and warning signs.',
+         seo='Glutathione for Pigmentation: What Helps and What to Avoid', desc='Can glutathione reduce pigmentation? Types on Indian skin, cream vs capsules, face areas, a night routine, how long it takes and when to see a dermatologist.',
          refs=['study', 'review', 'ijdvl'],
          qa=[('Does glutathione reduce pigmentation?', 'It may help some types look lighter over 8 to 12 weeks, mainly tan and acne marks, when used with daily sunscreen. It works modestly and gradually, and it is not proven for melasma.', ''),
              ('Which glutathione product is best for pigmentation?', 'A leave-on cream or serum, used at night, with SPF 30+ sunscreen every morning. Leave-on products are what the research tested; soaps and face washes rinse off too quickly.', '')],
@@ -1350,9 +1378,21 @@ NEW_GUIDES += [
 <h2>A routine that helps most pigmentation</h2><ol><li><b>Night:</b> gentle face wash such as %(wash)s, then a leave-on glutathione cream such as %(cream)s. More on picking one: <a href="/night-cream-for-pigmentation/">night cream for pigmentation</a>.</li><li><b>Morning:</b> broad-spectrum SPF 30+ sunscreen, reapplied outdoors.</li><li><b>Hands off:</b> do not pick pimples or scrub hard; irritation makes new marks.</li><li><b>Wait:</b> 8 to 12 weeks before judging. See <a href="/how-long-does-glutathione-take-to-work/">how long glutathione takes to work</a>.</li></ol>
 <h2>What the research shows</h2><p>In the best-known study, a 2%% glutathione lotion lowered the melanin index more than placebo over 10 weeks (%(study)s). A 2025 review called topical glutathione promising but noted that studies are few and small (%(review)s).</p>
 <h2>What to avoid</h2><ul><li>Steroid or unlabelled "fairness" creams that promise results in days (%(ijdvl)s).</li><li>Lemon, baking soda or toothpaste on the face.</li><li>Starting several strong actives at once.</li></ul>
+<h2>Glutathione cream or capsules for pigmentation?</h2><p>Many glutathione products for pigmentation sold in India are capsules or tablets. Small oral studies found only modest, mixed changes in skin tone, and supplements should be taken only with a doctor's advice. A leave-on cream is what the topical study tested and is the simpler, lower-risk place to start. Compare all forms in <a href="/glutathione-cream-vs-tablets-vs-injections/">cream vs tablets vs injections</a>.</p>
+<h2>Pigmentation by area</h2><div class="tbl"><table><thead><tr><th>Area</th><th>Common cause</th><th>Read</th></tr></thead><tbody>
+<tr><td>Around the mouth</td><td>Lip licking, friction, irritation from toothpaste, sun</td><td><a href="/glutathione-cream-for-pigmentation-around-mouth/">Pigmentation around the mouth</a></td></tr>
+<tr><td>Forehead</td><td>Sun, helmet or cap friction, hair products</td><td><a href="/glutathione-cream-for-dark-forehead/">Dark forehead</a></td></tr>
+<tr><td>Neck</td><td>Sun and friction; thick velvety skin needs a doctor</td><td><a href="/glutathione-for-dark-neck/">Dark neck</a></td></tr>
+<tr><td>Under the eyes</td><td>Genetics, thin skin, rubbing</td><td><a href="/glutathione-for-dark-circles/">Dark circles</a></td></tr>
+<tr><td>Underarms and body</td><td>Shaving, friction, tight clothes</td><td><a href="/glutathione-for-underarms-and-body/">Underarms and body</a></td></tr>
+</tbody></table></div>
+<h2>Ingredients that pair well for pigmentation</h2><p>Niacinamide helps reduce how much pigment reaches the skin surface and is gentle; vitamin C adds daytime antioxidant support under sunscreen. Some people use other ingredients such as tranexamic acid or kojic acid; add one new product at a time. See <a href="/glutathione-vs-tranexamic-acid/">glutathione vs tranexamic acid</a> and <a href="/glutathione-and-niacinamide/">glutathione with niacinamide</a>.</p>
 <h2>When to see a dermatologist</h2><p>Patches on both cheeks, a spot that changes size, shape or colour, bleeding, or no change after 3 months of care.</p><p>Choosing an ingredient for single spots? Read <a href="/glutathione-vs-alpha-arbutin/">glutathione vs alpha arbutin for dark spots</a>.</p>''',
          faq=[('How long does glutathione take to reduce pigmentation?', 'Most people need 8 to 12 weeks of nightly use with daily sunscreen to see tan or acne marks look lighter. Deeper pigmentation takes longer or needs a dermatologist.'),
-              ('Can pigmentation come back after stopping glutathione?', 'Yes, if the cause continues. Sun exposure brings tan and spots back, which is why daily sunscreen matters more than any single cream.')]),
+              ('Can pigmentation come back after stopping glutathione?', 'Yes, if the cause continues. Sun exposure brings tan and spots back, which is why daily sunscreen matters more than any single cream.'),
+              ('Are glutathione tablets good for pigmentation?', 'Small studies of tablets found modest, mixed changes in skin tone. Take them only with a doctor\'s advice; for most people a leave-on cream with daily sunscreen is the simpler start.'),
+              ('Can glutathione remove pigmentation permanently?', 'No. It may help some pigmentation look lighter over weeks, but tan and spots return with sun exposure. No cream changes your natural skin colour or gives permanent results.'),
+              ('Is glutathione good for hormonal pigmentation?', 'Patchy pigmentation linked to hormones is often melasma, which needs a dermatologist. A gentle cream can be part of their plan but is not a treatment on its own.')]),
 
     dict(slug='how-long-does-glutathione-take-to-work', title='How long does glutathione cream take to work? A week-by-week timeline', short='How long it takes',
          blurb='What to expect in week 1, month 1 and month 3 of using a glutathione cream, and the common reasons people see no change.',

@@ -91,8 +91,8 @@ KW_NOV04 = [
          title='How to spot a fake glutathione cream: 8 checks before you buy',
          short='Spot a fake glutathione cream',
          blurb='Eight practical checks to avoid fake or unsafe glutathione creams: seller, label, ingredients, price, batch details, claims and what to do if skin reacts.',
-         seo='How to Spot a Fake Glutathione Cream: 8 Checks',
-         desc='How to spot a fake glutathione cream: check the seller, label, ingredient list, batch and expiry, price and claims. 8 simple checks before you buy online.',
+         seo='How to Spot a Fake Glutathione Cream: 8 Checks Before Buying',
+         desc='How to spot a fake glutathione cream in India: check the seller, label, ingredient list, batch and expiry, address, price and claims. 8 checks before you buy.',
          refs=[],
          qa=[("How do I know if a glutathione cream is fake?",
               "Check the seller, the full ingredient list, batch number and expiry date, a printed company address and a realistic price. Be careful of creams that promise fairness in days, have no ingredient list, or are sold only by anonymous sellers.", ''),
@@ -114,6 +114,14 @@ KW_NOV04 = [
 <tr><td>7. Packaging</td><td>Clean print, sealed jar, consistent spelling</td><td>Blurry print, spelling mistakes, loose seal</td></tr>
 <tr><td>8. How it feels</td><td>Mild, no sudden burning</td><td>Strong smell, burning or sudden fairness</td></tr>
 </tbody></table></div>
+
+<h2>What the label should show in India</h2>
+<p>Cosmetics sold in India are expected to carry clear label details. Before you open a jar, look for:</p>
+<ul><li>The product name and what it is (for example, "night cream").</li><li>The manufacturer's name and full address; for imported products, the importer's name and address too.</li><li>A manufacturing licence number (or import registration for imported products).</li><li>Batch number, date of manufacture and a "use before" or expiry date.</li><li>Net quantity (for example, 30 g) and the full ingredient list.</li><li>Directions for use and any warnings.</li></ul>
+<p>Missing several of these is a strong reason not to use the product. Our <a href="/glutathione-cream-ingredients/">glutathione cream ingredients checklist</a> explains what to look for in the ingredient list itself.</p>
+
+<h2>Red-flag claims on the pack</h2>
+<p>Words like "whitening in 7 days", "permanent fairness", "100%% result" or "doctor approved" with no name are warning signs, not features. A genuine cosmetic describes brighter, more even-looking skin over weeks and tells you to use sunscreen. Also be careful with creams sold loose in unlabelled tubs or mixed by a seller at home.</p>
 
 <h2>Why a cream that works too fast is a red flag</h2>
 <p>Skin renews over about 4 to 6 weeks, and a glutathione cream used with daily sunscreen may help tan and dark marks look lighter slowly over 8 to 12 weeks. A cream that changes your colour within a week may contain a strong hidden ingredient. See <a href="/glutathione-cream-results/">glutathione cream results</a> and <a href="/glutathione-for-skin-whitening/">glutathione for skin whitening</a>.</p>
@@ -150,7 +158,10 @@ KW_NOV04 = [
          faq=[("Is it safe to buy glutathione cream from Instagram sellers?", "Only if the seller shows the brand, a full ingredient list, batch details and an address. Anonymous sellers with unrealistic promises are a risk."),
               ("Does a low price mean a fake?", "Not always, but a price far below the brand's own site is a warning sign. Compare it with the official price first."),
               ("Can I check a GlutaNex order?", "Yes. Use the order number on the track order page, and contact us on WhatsApp if anything looks wrong."),
-              ("What should I do if my cream burns?", "Stop using it, rinse your face with water, apply a plain moisturiser and see a doctor if it does not settle.")]),
+              ("What should I do if my cream burns?", "Stop using it, rinse your face with water, apply a plain moisturiser and see a doctor if it does not settle."),
+              ("Are glutathione creams on Amazon and Flipkart genuine?", "Many are, but check that the listing is sold by the brand or an authorised seller, compare the price and jar with the brand's own website, and check the label on arrival."),
+              ("Where can I complain about a fake cosmetic in India?", "Report it to the marketplace or seller first and keep the jar and invoice. Cosmetics are regulated by India's drug control authorities, so you can also complain to your state drugs control department."),
+              ("Does a missing glutathione percentage mean the cream is fake?", "No. Many brands do not print the percentage. A missing ingredient list, address or batch number is a much bigger warning sign.")]),
 
     dict(slug='glutathione-cream-for-women-in-20s-and-30s',
          title='Glutathione cream for women in their 20s and 30s: when to start and how to use it',

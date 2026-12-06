@@ -79,7 +79,8 @@ NOV18 = [
 <li><b>Anyone allergic to gram flour, turmeric or milk.</b></li></ul>
 
 <h2>When to see a dermatologist</h2>
-<p>See a dermatologist if an ubtan or cream leaves your skin itchy, swollen, red or bumpy for more than a day, if dark patches on the cheeks keep spreading, or if acne is painful. Before a wedding, book this a few weeks ahead rather than in the last few days.</p>''',
+<p>See a dermatologist if an ubtan or cream leaves your skin itchy, swollen, red or bumpy for more than a day, if dark patches on the cheeks keep spreading, or if acne is painful. Before a wedding, book this a few weeks ahead rather than in the last few days.</p>
+<p>Preparing for a wedding? Read the <a href="/glutathione-wedding-skincare-kit/">wedding skincare kit and 12-week plan</a>.</p>''',
          faq=[("Can I leave ubtan on overnight?", "No. Rinse it off after about 10 minutes. Left on for hours it dries the skin, can irritate it and stains pillowcases."),
               ("How often can I use ubtan?", "Once or twice a week is enough. Daily ubtan with rubbing can make skin dry and sensitive, especially with a retinol night cream."),
               ("Does ubtan with glutathione cream make skin fair?", "No. Neither ubtan nor glutathione cream changes your natural skin colour. With daily sunscreen, a cream may help tan and dark marks look lighter over weeks."),

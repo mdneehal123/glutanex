@@ -52,7 +52,8 @@ OCT20_A = [
 <li><b>Ordering now?</b> Delivery usually takes 3–7 days, depending on your pin code, so an order placed from 1 November may arrive after Diwali or Bhai Dooj. It still works well as a wedding-season or "start after the festival" gift. Details are on the <a href="/shipping-policy/">shipping page</a>. Free shipping and Cash on Delivery are available.</li>
 <li><b>Tell them it is a night cream with retinol.</b> It should not be used in pregnancy or while breastfeeding unless their doctor says it is fine. See <a href="/glutathione-in-pregnancy/">glutathione in pregnancy</a>.</li>
 <li><b>Add a note:</b> start 2–3 nights a week, sunscreen every morning, and give it 8–12 weeks. A gift that comes with honest expectations is a better gift.</li></ul>
-<h2>The honest bottom line</h2><p>For Diwali itself, aim for comfortable, hydrated, rested skin rather than a different shade. Keep the last week simple, protect your skin from the sun, and think of the weeks after Diwali as the real start. Your natural skin colour is not something to fix for a festival.</p>''',
+<h2>The honest bottom line</h2><p>For Diwali itself, aim for comfortable, hydrated, rested skin rather than a different shade. Keep the last week simple, protect your skin from the sun, and think of the weeks after Diwali as the real start. Your natural skin colour is not something to fix for a festival.</p>
+<p>Wedding season after Diwali? Plan ahead with our <a href="/glutathione-wedding-skincare-kit/">wedding skincare kit</a>.</p>''',
          faq=[("Can I use glutathione cream on Diwali night?",
                "If you have used it comfortably for weeks, yes, after removing makeup fully. If it is new to you or your skin feels irritated after a long day, skip it that night and use a plain moisturiser."),
               ("Should I get a facial or bleach before Diwali?",

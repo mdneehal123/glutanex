@@ -124,7 +124,8 @@ OCT20_D = [
 <li>Do they avoid claims like whitening, permanent results or results in days?</li></ul>
 <p>A brand that answers these plainly is usually a better bet than one with an impressive percentage and vague answers.</p>
 <h2>Percentages in serums, soaps and face washes</h2><p>Serums often show a percentage because they are simpler formulas. Soaps and face washes stay on skin for under a minute before rinsing, so their glutathione percentage tells you little about results. Use a face wash such as %(wash)s for gentle cleansing, and rely on a leave-on cream for the active part of the routine. Compare formats: <a href="/glutathione-serum-vs-cream-vs-soap/">serum vs cream vs soap</a>.</p>
-<p>Since percentages are rarely printed, compare value another way: <a href="/glutathione-cream-price-in-india/">glutathione cream price in India and price per gram</a>.</p>''',
+<p>Since percentages are rarely printed, compare value another way: <a href="/glutathione-cream-price-in-india/">glutathione cream price in India and price per gram</a>.</p>
+<p>Worried a cream is not genuine? Use our <a href="/how-to-spot-fake-glutathione-cream/">8 checks to spot a fake glutathione cream</a>.</p>''',
          faq=[("What percentage of glutathione is in GlutaNex Night Cream?",
                "GlutaNex does not publish ingredient percentages. The full ingredient list is on the product page and pack."),
               ("Is 2%% glutathione cream good?",

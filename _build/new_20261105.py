@@ -57,7 +57,8 @@ NOV05 = [
 <li><b>Expecting quick results.</b> Skin turnover takes weeks.</li></ul>
 
 <h2>When to see a dermatologist</h2>
-<p>See a doctor if the darkening is patchy and spreading, itchy or scaly, started after a new hair dye or medicine, appeared with other changes such as darker velvety skin on the neck, or has not changed after 3 months of sunscreen and gentle care. Patch test any new cream on the jaw or inner arm for 24 to 48 hours first, and avoid retinol creams in pregnancy or while breastfeeding unless your doctor says otherwise.</p>''',
+<p>See a doctor if the darkening is patchy and spreading, itchy or scaly, started after a new hair dye or medicine, appeared with other changes such as darker velvety skin on the neck, or has not changed after 3 months of sunscreen and gentle care. Patch test any new cream on the jaw or inner arm for 24 to 48 hours first, and avoid retinol creams in pregnancy or while breastfeeding unless your doctor says otherwise.</p>
+<p>Other kinds of uneven tone on the face are covered in <a href="/glutathione-for-pigmentation/">glutathione for pigmentation</a>.</p>''',
          faq=[("How long does it take for a dark forehead to look lighter?", "Tan often looks lighter over a few weeks once you protect the skin daily. Marks and friction darkening take longer, often 8 to 12 weeks or more, and some only lighten partly."),
               ("Can a helmet make the forehead dark?", "It can add to it. Sweat, heat and rubbing from helmet padding irritate the skin, and the area just below the helmet still gets sun. Keep the liner clean and wash your face after long rides."),
               ("Can hair oil cause a dark forehead?", "Oil that runs onto the forehead can cause small bumps and irritation, which may leave darker skin. Keep oil to the scalp and wash it off the face before bed."),

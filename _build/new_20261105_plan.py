@@ -7,8 +7,8 @@ PLAN05 = [
          title='Wedding skincare kit: an 8 to 12 week glutathione routine for brides and grooms',
          short='Wedding skincare kit',
          blurb='What a simple wedding skincare kit needs (cleanser, night cream, body wash, sunscreen), a week-by-week plan from 12 weeks out, and what to avoid in the last 2 weeks.',
-         seo='Wedding Skincare Kit: 8 to 12 Week Routine for Bride and Groom',
-         desc='A wedding skincare kit for Indian skin: face wash, glutathione night cream, body wash and sunscreen, with a week-by-week plan for brides and grooms.',
+         seo='Wedding Skincare Kit: 12-Week Routine for Bride and Groom',
+         desc='Wedding skincare kit for Indian skin: face wash, night cream, body wash and sunscreen, a 12-week plan for brides and grooms, and what to skip before the day.',
          refs=[],
          qa=[("What should a wedding skincare kit have?",
               "Four things cover most needs: a gentle face wash, a night treatment, a body wash and a daily sunscreen. The %(trio)s has the first three in one order; add a sunscreen you already like.", ''),
@@ -45,8 +45,14 @@ PLAN05 = [
 </tbody></table></div>
 <p>Many families avoid wedding dates from mid-December to mid-January, so a lot of functions cluster in early December and again from late January. In north India these weeks are also cold and dry: a richer moisturiser on top of the night cream helps. See <a href="/glutathione-cream-in-winter/">glutathione cream in winter</a>.</p>
 
+<h2>Skincare kit or bridal facial kit?</h2>
+<p>Many "bridal kits" sold online are facial kits: a cleanser, scrub, mask and cream used once in a while, like a salon facial at home. A <b>skincare kit</b> is different: products you use every day for 8 to 12 weeks. Daily, steady care plus sunscreen does more for tan and marks than an occasional facial. If you love facials, keep them as an extra, have the last one 2 to 3 weeks before the wedding, and do not do a scrub and a retinol night cream on the same night. See <a href="/glutathione-cream-after-facial/">glutathione cream after a facial</a>.</p>
+
+<h2>Function-day checklist: haldi, mehendi, sangeet</h2>
+<ul><li><b>Haldi:</b> wash off the paste gently with lukewarm water and a mild cleanser; no scrubbing. Skip the night cream that night if skin feels tender. Using ubtan at home before? See <a href="/glutathione-cream-with-ubtan/">glutathione cream with ubtan</a>.</li><li><b>Mehendi:</b> often outdoors in the day: sunscreen on the face, neck and arms, reapplied after 2 to 3 hours.</li><li><b>Sangeet and reception:</b> remove makeup fully the same night with a gentle wash, then a plain moisturiser if skin feels tight.</li><li><b>Every morning:</b> sunscreen, even on cloudy winter days.</li></ul>
+
 <h2>For grooms</h2>
-<p>The same plan works. Shaving and the night cream can both irritate, so shave in the morning and apply the cream at night, not on freshly nicked skin. Helmet and bike tan on the forehead and neck responds best to daily sunscreen. See <a href="/glutathione-cream-for-men/">glutathione cream for men</a>.</p>
+<p>The same plan works, plus a gentle shave routine: a sharp blade, shaving with the grain and a plain moisturiser after. Shaving and the night cream can both irritate, so shave in the morning and apply the cream at night, not on freshly nicked skin. Helmet and bike tan on the forehead and neck responds best to daily sunscreen. See <a href="/glutathione-cream-for-men/">glutathione cream for men</a>.</p>
 
 <h2>What to avoid</h2>
 <ul><li>Starting anything new in the last 2 weeks.</li><li>Lemon, bleach creams or "instant fair" packs: they irritate and can leave patches.</li><li>Layering retinol with other retinol, AHA or BHA products on the same night.</li><li>Skipping sunscreen on haldi, mehendi and outdoor days.</li></ul>
@@ -55,7 +61,10 @@ PLAN05 = [
          faq=[("My wedding is in February. When should I start?", "Start in December. That gives about 8 to 12 weeks: patch test first, use the night cream 2 to 3 nights a week at first, and wear sunscreen every morning."),
               ("Is the Glow Trio a good wedding gift?", "Yes. It is the full GlutaNex range in one box, with free shipping and Cash on Delivery. Send it 8 weeks or more before the wedding so there is time to use it."),
               ("Should I get a facial before the wedding?", "If you like facials, have the last one 2 to 3 weeks before, not in the final week, so any redness has time to settle."),
-              ("Can I use the night cream on my body?", "It is made for the face. For arms, neck and back use the body wash daily and sunscreen on exposed skin.")]),
+              ("Can I use the night cream on my body?", "It is made for the face. For arms, neck and back use the body wash daily and sunscreen on exposed skin."),
+              ("Is a bridal facial kit enough before the wedding?", "A facial kit is an occasional extra. Daily cleansing, a night cream started 8 to 12 weeks before and sunscreen every morning do more for tan and marks than facials alone."),
+              ("What should a groom's skincare kit have?", "A gentle face wash, a night cream, a body wash and a daily sunscreen, plus a simple shave routine. Apply the night cream at night, not on freshly shaved or nicked skin."),
+              ("Can I use haldi or ubtan with the night cream?", "Not on the same night. Haldi and ubtan pastes can be drying or scrubby; on those days wash gently, skip the night cream and use a plain moisturiser.")]),
 
     dict(slug='skincare-gift-sets-india',
          title='Skincare gift sets in India: what to give under ₹1,000 and under ₹3,000',

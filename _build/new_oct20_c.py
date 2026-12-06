@@ -57,7 +57,8 @@ OCT20_C = [
 
 <h2>When to see a dermatologist</h2>
 <ul><li>Symmetrical brown patches on the face that keep returning.</li><li>Pigment that started with pregnancy, birth-control pills or a hormonal condition.</li><li>A spot that changes shape, colour or size, itches or bleeds.</li><li>No change after three months of a careful routine.</li></ul>
-<p>A doctor can confirm what the pigment is and decide whether prescription options, including tranexamic acid tablets, make sense for you.</p>''',
+<p>A doctor can confirm what the pigment is and decide whether prescription options, including tranexamic acid tablets, make sense for you.</p>
+<p>For the different types of pigmentation and what helps each, read <a href="/glutathione-for-pigmentation/">glutathione for pigmentation</a>.</p>''',
          faq=[('Does GlutaNex contain tranexamic acid?', 'No. The GlutaNex Night Cream contains glutathione, niacinamide, vitamin C, retinol, hyaluronic acid, ceramides, salicylic acid, peptides, aloe vera, turmeric and neem extracts. It does not contain tranexamic acid.'),
               ('Can I use tranexamic acid serum at night with a retinol cream?', 'It is usually gentle, but while you are starting a retinol cream it is simpler to keep the tranexamic acid serum for mornings, under sunscreen, so you can tell which product causes any irritation.'),
               ('Is tranexamic acid safe in pregnancy?', 'Ask your doctor. Tablets in particular should only be taken on a doctor\'s advice, and retinol creams are best avoided in pregnancy unless your doctor says otherwise.'),
@@ -311,7 +312,8 @@ OCT20_C = [
 <p>We cannot comment on individual sellers we do not know, and we do not accuse anyone without facts. Checking the pack and buying through the routes above is the simplest way to be sure.</p>
 
 <h2>Related guides</h2>
-<p>For general advice on choosing any glutathione cream, see <a href="/best-glutathione-cream-in-india/">how to choose a glutathione cream</a> and <a href="/glutathione-cream-price-in-india/">glutathione cream prices in India</a>. Once your jar arrives, start slowly: <a href="/how-to-use-glutathione-cream/">how to use glutathione cream</a>.</p>''',
+<p>For general advice on choosing any glutathione cream, see <a href="/best-glutathione-cream-in-india/">how to choose a glutathione cream</a> and <a href="/glutathione-cream-price-in-india/">glutathione cream prices in India</a>. Once your jar arrives, start slowly: <a href="/how-to-use-glutathione-cream/">how to use glutathione cream</a>.</p>
+<p>The same checks work for any brand: <a href="/how-to-spot-fake-glutathione-cream/">how to spot a fake glutathione cream</a>.</p>''',
          faq=[('Is GlutaNex sold in shops?', 'GlutaNex is sold through glutanex.co.in, WhatsApp orders and the official marketplace links shown in our site footer, such as Amazon and Flipkart. If you find it elsewhere, message us to check before buying.'),
               ('Is Cash on Delivery available on genuine GlutaNex orders?', 'Yes. On glutanex.co.in you can choose Cash on Delivery with no COD fee, pay online with Razorpay, or order on WhatsApp. Shipping is free.'),
               ('Does GlutaNex sell glutathione tablets or injections?', 'No. GlutaNex makes the Glutathione Night Cream and the Gluta Boost Face Wash. Tablets or injections sold under our name are not ours.'),
