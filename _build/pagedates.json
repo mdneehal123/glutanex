@@ -240,14 +240,19 @@
   "pub": "2026-11-22"
  },
  "/glutathione-cream-after-peeling-solution/": {
-  "h": "60e4d2862321fd90",
-  "mod": "2026-12-05",
+  "h": "ddd4c7b77d933805",
+  "mod": "2026-12-06",
   "pub": "2026-12-05"
  },
  "/glutathione-cream-after-shaving/": {
   "h": "5a896eed8de64b78",
   "mod": "2026-11-22",
   "pub": "2026-11-01"
+ },
+ "/glutathione-cream-after-sunburn/": {
+  "h": "b549e819ae3ebfa3",
+  "mod": "2026-12-06",
+  "pub": "2026-12-06"
  },
  "/glutathione-cream-after-swimming/": {
   "h": "5b759828fb3d7158",
@@ -400,8 +405,8 @@
   "pub": "2026-11-09"
  },
  "/glutathione-cream-with-amla/": {
-  "h": "8b5af698f0fcb908",
-  "mod": "2026-12-05",
+  "h": "fd41502489bc59d1",
+  "mod": "2026-12-06",
   "pub": "2026-12-05"
  },
  "/glutathione-cream-with-argan-oil/": {
@@ -503,6 +508,11 @@
   "h": "201c0662cfa4f460",
   "mod": "2026-11-29",
   "pub": "2026-11-28"
+ },
+ "/glutathione-cream-with-manjistha/": {
+  "h": "bf0627af96f464ba",
+  "mod": "2026-12-06",
+  "pub": "2026-12-06"
  },
  "/glutathione-cream-with-masoor-dal/": {
   "h": "9398ccb3fed7d6a5",
@@ -740,8 +750,8 @@
   "pub": "2026-10-20"
  },
  "/glutathione-guides/": {
-  "h": "2a0daa7d4e9be49b",
-  "mod": "2026-12-05",
+  "h": "7b8207d34f8318b4",
+  "mod": "2026-12-06",
   "pub": "2026-10-11"
  },
  "/glutathione-in-pregnancy/": {
