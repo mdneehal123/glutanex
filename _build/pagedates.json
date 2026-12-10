@@ -250,8 +250,8 @@
   "pub": "2026-11-01"
  },
  "/glutathione-cream-after-sunburn/": {
-  "h": "b549e819ae3ebfa3",
-  "mod": "2026-12-06",
+  "h": "b45e7ac6b4702427",
+  "mod": "2026-12-10",
   "pub": "2026-12-06"
  },
  "/glutathione-cream-after-swimming/": {
@@ -288,6 +288,11 @@
   "h": "ff77afe37d2fd177",
   "mod": "2026-11-05",
   "pub": "2026-10-20"
+ },
+ "/glutathione-cream-for-dark-eyelids/": {
+  "h": "e439e26e908b9753",
+  "mod": "2026-12-10",
+  "pub": "2026-12-10"
  },
  "/glutathione-cream-for-dark-forehead/": {
   "h": "0b9b0f3e669edcb9",
@@ -414,6 +419,11 @@
   "mod": "2026-11-28",
   "pub": "2026-11-27"
  },
+ "/glutathione-cream-with-avocado/": {
+  "h": "e4ae6a1ed293e681",
+  "mod": "2026-12-10",
+  "pub": "2026-12-10"
+ },
  "/glutathione-cream-with-bakuchiol/": {
   "h": "a0cbc8c315599b22",
   "mod": "2026-11-26",
@@ -510,8 +520,8 @@
   "pub": "2026-11-28"
  },
  "/glutathione-cream-with-manjistha/": {
-  "h": "bf0627af96f464ba",
-  "mod": "2026-12-06",
+  "h": "fc060945c1e01e6a",
+  "mod": "2026-12-10",
   "pub": "2026-12-06"
  },
  "/glutathione-cream-with-masoor-dal/": {
@@ -750,8 +760,8 @@
   "pub": "2026-10-20"
  },
  "/glutathione-guides/": {
-  "h": "db67a37c85f602fe",
-  "mod": "2026-12-06",
+  "h": "ad23a093bd8b5969",
+  "mod": "2026-12-10",
   "pub": "2026-10-11"
  },
  "/glutathione-in-pregnancy/": {
