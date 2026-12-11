@@ -290,14 +290,19 @@
   "pub": "2026-10-20"
  },
  "/glutathione-cream-for-dark-eyelids/": {
-  "h": "e439e26e908b9753",
-  "mod": "2026-12-10",
+  "h": "92c33539b59f2d3b",
+  "mod": "2026-12-11",
   "pub": "2026-12-10"
  },
  "/glutathione-cream-for-dark-forehead/": {
   "h": "0b9b0f3e669edcb9",
   "mod": "2026-12-06",
   "pub": "2026-11-05"
+ },
+ "/glutathione-cream-for-dark-nose/": {
+  "h": "aea795aa618b9ee8",
+  "mod": "2026-12-11",
+  "pub": "2026-12-11"
  },
  "/glutathione-cream-for-diwali/": {
   "h": "f4b4b83a05b10637",
@@ -420,8 +425,8 @@
   "pub": "2026-11-27"
  },
  "/glutathione-cream-with-avocado/": {
-  "h": "e4ae6a1ed293e681",
-  "mod": "2026-12-10",
+  "h": "4c0877a8d84de645",
+  "mod": "2026-12-11",
   "pub": "2026-12-10"
  },
  "/glutathione-cream-with-bakuchiol/": {
@@ -528,6 +533,11 @@
   "h": "9398ccb3fed7d6a5",
   "mod": "2026-12-02",
   "pub": "2026-12-01"
+ },
+ "/glutathione-cream-with-methi/": {
+  "h": "f55be2d80ea9ccd2",
+  "mod": "2026-12-11",
+  "pub": "2026-12-11"
  },
  "/glutathione-cream-with-mulethi/": {
   "h": "447329745d815530",
@@ -760,8 +770,8 @@
   "pub": "2026-10-20"
  },
  "/glutathione-guides/": {
-  "h": "ad23a093bd8b5969",
-  "mod": "2026-12-10",
+  "h": "894decbc70ca5a02",
+  "mod": "2026-12-11",
   "pub": "2026-10-11"
  },
  "/glutathione-in-pregnancy/": {
