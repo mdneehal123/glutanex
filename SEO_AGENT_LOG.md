@@ -94,6 +94,8 @@
 | 2026-12-10 | glutathione cream for dark eyelids (can I apply glutathione cream on eyelids) | /glutathione-cream-for-dark-eyelids/ | Results were foreign glutathione eye-cream listings and a Practo question; nothing honest on eyelid safety for a retinol/BHA cream. Causes table, eye-safe routine, kajal habits, when to see a dermatologist |
 | 2026-12-11 | glutathione cream with methi (methi / fenugreek face pack) | /glutathione-cream-with-methi/ | Results were only glutathione cream product listings on Flipkart, 1mg, Nykaa and Purplle; no page answers whether a methi pack and the cream can be used together. |
 | 2026-12-11 | glutathione cream for dark nose | /glutathione-cream-for-dark-nose/ | Results were only 1mg/Flipkart/Nykaa product listings and a pharmacy 'whitening creams' list; no guide on causes (sun, spectacles, blackheads) or safe use around the nostrils. |
+| 2026-12-12 | glutathione cream with flaxseed gel (alsi gel) | /glutathione-cream-with-flaxseed-gel/ | Results were only foreign glutathione cream product pages (US supplement brands, Walmart, INCIDecoder); nothing on using homemade flaxseed gel with a glutathione or retinol night cream, how to make it safely or how long it keeps. |
+| 2026-12-12 | glutathione cream with apple cider vinegar | /glutathione-cream-with-apple-cider-vinegar/ | Results were US supplement blogs about drinking ACV with glutathione pills and foreign cream listings; nothing on the face-toner hack with a retinol + salicylic acid night cream. Honest "better not" answer with safer swaps and what to do if it stings. |
 
 ## Freshness
 Monthly freshness updater. Do not refresh the same page again within 3 months of the date shown.
